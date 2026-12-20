@@ -41,3 +41,4 @@ This repository contains my work completed during my Data Analytics Internship.
 ## Purpose
 
 The purpose of this repository is to maintain and showcase my practical learning and completed internship assignments.
+Thank You
