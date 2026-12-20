@@ -1,0 +1,1001 @@
+Invoice_ID,Date,Branch,City,Customer_Type,Gender,Product_Line,Unit_Price,Quantity,Discount,Payment,Total
+INV-0001,2026-02-05,A,Mumbai,Member,Female,Food and beverages,197.02,4,0.0,E-wallet,788.08
+INV-0002,2026-05-10,D,Navi Mumbai,Member,Female,Food and beverages,51.11,4,0.0,E-wallet,204.44
+INV-0003,2026-02-10,D,Navi Mumbai,Normal,Male,Fashion accessories,154.04,5,0.0,Credit card,770.2
+INV-0004,2026-01-24,B,Thane,Normal,Female,Fashion accessories,288.66,6,0.0,Credit card,1731.96
+INV-0005,2026-05-18,C,Pune,Member,Male,Home and lifestyle,169.03,1,0.1,Cash,152.13
+INV-0006,2026-02-19,C,Pune,Member,Female,Health and beauty,262.67,6,0.15,E-wallet,1339.62
+INV-0007,2026-04-08,B,Thane,Normal,Male,Electronic accessories,887.88,4,0.0,E-wallet,3551.52
+INV-0008,2026-06-29,C,Pune,Member,Female,Fashion accessories,133.1,4,0.05,E-wallet,505.78
+INV-0009,2026-02-26,B,Thane,Normal,Female,Fashion accessories,157.5,5,0.15,Cash,669.38
+INV-0010,2026-05-26,A,Mumbai,Normal,Female,Electronic accessories,408.96,2,0.0,E-wallet,817.92
+INV-0011,2026-03-09,D,Navi Mumbai,Member,Female,Sports and travel,626.2,8,0.0,E-wallet,5009.6
+INV-0012,2026-04-03,C,Pune,Member,Female,Health and beauty,250.45,10,0.1,E-wallet,2254.05
+INV-0013,2026-06-10,D,Navi Mumbai,Member,Male,Food and beverages,199.94,2,0.0,E-wallet,399.88
+INV-0014,2026-03-06,A,Mumbai,Member,Female,Sports and travel,304.24,8,0.15,E-wallet,2068.83
+INV-0015,2026-02-10,C,Pune,Normal,Female,Health and beauty,162.46,5,0.1,E-wallet,731.07
+INV-0016,2026-06-10,C,Pune,Normal,Female,Home and lifestyle,392.88,9,0.0,Cash,3535.92
+INV-0017,2026-06-03,C,Pune,Normal,Male,Fashion accessories,177.94,9,0.0,Cash,1601.46
+INV-0018,2026-01-15,A,Mumbai,Member,Female,Electronic accessories,800.55,5,0.0,Cash,4002.75
+INV-0019,2026-02-02,D,Navi Mumbai,Normal,Female,Food and beverages,245.49,9,0.0,Credit card,2209.41
+INV-0020,2026-04-13,D,Navi Mumbai,Normal,Male,Fashion accessories,281.16,4,0.05,E-wallet,1068.41
+INV-0021,2026-01-06,D,Navi Mumbai,Member,Female,Food and beverages,95.82,2,0.05,Cash,182.06
+INV-0022,2026-01-09,A,Mumbai,Normal,Female,Health and beauty,267.2,4,0.0,E-wallet,1068.8
+INV-0023,2026-02-03,B,Thane,Normal,Female,Electronic accessories,628.56,4,0.15,Credit card,2137.1
+INV-0024,2026-04-19,D,Navi Mumbai,Normal,Male,Fashion accessories,60.0,7,0.05,E-wallet,399.0
+INV-0025,2026-04-14,A,Mumbai,Normal,Female,Health and beauty,275.24,2,0.0,Cash,550.48
+INV-0026,2026-02-16,B,Thane,Normal,Male,Fashion accessories,177.12,3,0.1,Cash,478.22
+INV-0027,2026-01-13,A,Mumbai,Member,Female,Sports and travel,577.13,9,0.0,Cash,5194.17
+INV-0028,2026-01-16,B,Thane,Member,Male,Sports and travel,370.81,4,0.1,Cash,1334.92
+INV-0029,2026-04-19,D,Navi Mumbai,Normal,Female,Electronic accessories,839.74,8,0.05,Cash,6382.02
+INV-0030,2026-01-16,C,Pune,Normal,Female,Fashion accessories,291.71,10,0.15,Cash,2479.53
+INV-0031,2026-01-15,D,Navi Mumbai,Member,Female,Home and lifestyle,463.72,9,0.0,Cash,4173.48
+INV-0032,2026-05-26,A,Mumbai,Member,Female,Health and beauty,350.25,7,0.0,E-wallet,2451.75
+INV-0033,2026-03-22,A,Mumbai,Normal,Female,Sports and travel,480.72,10,0.15,E-wallet,4086.12
+INV-0034,2026-04-28,C,Pune,Normal,Female,Fashion accessories,105.39,3,0.05,Cash,300.36
+INV-0035,2026-05-18,D,Navi Mumbai,Member,Male,Home and lifestyle,499.3,2,0.0,Cash,998.6
+INV-0036,2026-02-10,C,Pune,Normal,Male,Food and beverages,225.25,6,0.05,E-wallet,1283.92
+INV-0037,2026-02-04,A,Mumbai,Normal,Female,Health and beauty,334.16,5,0.0,Cash,1670.8
+INV-0038,2026-02-22,B,Thane,Normal,Male,Electronic accessories,311.04,4,0.05,Credit card,1181.95
+INV-0039,2026-01-01,A,Mumbai,Normal,Female,Food and beverages,175.03,5,0.0,E-wallet,875.15
+INV-0040,2026-05-24,C,Pune,Member,Female,Fashion accessories,231.43,9,0.1,Cash,1874.58
+INV-0041,2026-05-22,B,Thane,Member,Male,Home and lifestyle,66.21,6,0.15,Cash,337.67
+INV-0042,2026-02-23,A,Mumbai,Member,Female,Electronic accessories,379.01,1,0.05,Credit card,360.06
+INV-0043,2026-02-15,D,Navi Mumbai,Normal,Female,Home and lifestyle,387.26,4,0.0,Cash,1549.04
+INV-0044,2026-02-10,C,Pune,Member,Male,Sports and travel,573.43,4,0.05,Cash,2179.03
+INV-0045,2026-03-20,D,Navi Mumbai,Member,Female,Fashion accessories,87.89,8,0.05,Cash,667.96
+INV-0046,2026-03-31,B,Thane,Normal,Male,Sports and travel,270.09,2,0.05,Cash,513.17
+INV-0047,2026-01-28,A,Mumbai,Normal,Male,Electronic accessories,226.43,5,0.0,E-wallet,1132.15
+INV-0048,2026-04-09,C,Pune,Member,Male,Sports and travel,447.97,9,0.0,Cash,4031.73
+INV-0049,2026-04-04,D,Navi Mumbai,Normal,Female,Food and beverages,151.58,9,0.0,E-wallet,1364.22
+INV-0050,2026-05-10,C,Pune,Normal,Male,Home and lifestyle,191.26,2,0.05,Credit card,363.39
+INV-0051,2026-04-18,D,Navi Mumbai,Normal,Female,Health and beauty,146.44,3,0.0,E-wallet,439.32
+INV-0052,2026-03-15,C,Pune,Member,Male,Sports and travel,410.68,1,0.05,E-wallet,390.15
+INV-0053,2026-05-02,C,Pune,Member,Female,Sports and travel,342.74,4,0.15,Credit card,1165.32
+INV-0054,2026-02-27,C,Pune,Member,Female,Food and beverages,212.78,4,0.05,Cash,808.56
+INV-0055,2026-04-27,A,Mumbai,Normal,Female,Fashion accessories,295.74,10,0.0,E-wallet,2957.4
+INV-0056,2026-01-28,D,Navi Mumbai,Normal,Female,Sports and travel,315.78,3,0.0,Cash,947.34
+INV-0057,2026-02-04,D,Navi Mumbai,Normal,Male,Food and beverages,159.27,2,0.1,Credit card,286.69
+INV-0058,2026-04-26,D,Navi Mumbai,Normal,Female,Home and lifestyle,250.66,3,0.1,E-wallet,676.78
+INV-0059,2026-04-23,C,Pune,Member,Male,Home and lifestyle,268.07,4,0.05,Cash,1018.67
+INV-0060,2026-02-05,C,Pune,Member,Female,Electronic accessories,342.16,9,0.0,Credit card,3079.44
+INV-0061,2026-03-26,B,Thane,Normal,Male,Health and beauty,117.02,7,0.1,Cash,737.23
+INV-0062,2026-05-28,B,Thane,Normal,Male,Sports and travel,309.27,10,0.0,Cash,3092.7
+INV-0063,2026-05-20,C,Pune,Member,Male,Electronic accessories,697.85,7,0.15,Cash,4152.21
+INV-0064,2026-06-21,C,Pune,Normal,Female,Sports and travel,370.81,7,0.05,Credit card,2465.89
+INV-0065,2026-05-25,B,Thane,Member,Female,Home and lifestyle,290.36,7,0.15,E-wallet,1727.64
+INV-0066,2026-03-08,D,Navi Mumbai,Normal,Male,Fashion accessories,264.72,3,0.0,Cash,794.16
+INV-0067,2026-04-18,D,Navi Mumbai,Normal,Female,Electronic accessories,356.75,7,0.05,Credit card,2372.39
+INV-0068,2026-06-16,A,Mumbai,Member,Female,Health and beauty,234.19,6,0.0,Cash,1405.14
+INV-0069,2026-03-03,B,Thane,Member,Male,Fashion accessories,257.4,10,0.0,E-wallet,2574.0
+INV-0070,2026-04-05,A,Mumbai,Member,Female,Home and lifestyle,476.49,8,0.05,Cash,3621.32
+INV-0071,2026-06-23,C,Pune,Normal,Male,Food and beverages,163.63,5,0.15,E-wallet,695.43
+INV-0072,2026-06-28,B,Thane,Normal,Female,Food and beverages,166.38,4,0.0,E-wallet,665.52
+INV-0073,2026-05-10,A,Mumbai,Normal,Female,Electronic accessories,516.85,6,0.0,Credit card,3101.1
+INV-0074,2026-02-09,D,Navi Mumbai,Normal,Female,Food and beverages,133.87,6,0.1,E-wallet,722.9
+INV-0075,2026-04-30,C,Pune,Normal,Male,Home and lifestyle,413.69,9,0.1,Credit card,3350.89
+INV-0076,2026-04-29,B,Thane,Normal,Male,Food and beverages,102.18,8,0.0,Cash,817.44
+INV-0077,2026-03-08,D,Navi Mumbai,Normal,Male,Electronic accessories,229.11,4,0.05,E-wallet,870.62
+INV-0078,2026-03-03,C,Pune,Normal,Male,Home and lifestyle,54.57,4,0.0,E-wallet,218.28
+INV-0079,2026-01-05,B,Thane,Member,Male,Health and beauty,211.39,8,0.1,Cash,1522.01
+INV-0080,2026-05-02,D,Navi Mumbai,Normal,Male,Health and beauty,127.59,10,0.05,E-wallet,1212.11
+INV-0081,2026-03-06,C,Pune,Member,Female,Electronic accessories,656.34,5,0.05,E-wallet,3117.62
+INV-0082,2026-02-19,B,Thane,Member,Male,Electronic accessories,178.03,9,0.0,Credit card,1602.27
+INV-0083,2026-04-03,C,Pune,Member,Male,Food and beverages,215.69,5,0.0,Cash,1078.45
+INV-0084,2026-03-16,B,Thane,Member,Male,Electronic accessories,117.32,1,0.15,Cash,99.72
+INV-0085,2026-03-29,A,Mumbai,Member,Female,Home and lifestyle,177.95,8,0.1,Credit card,1281.24
+INV-0086,2026-01-19,D,Navi Mumbai,Member,Female,Food and beverages,213.53,7,0.1,Cash,1345.24
+INV-0087,2026-04-17,C,Pune,Member,Male,Food and beverages,248.75,2,0.15,Credit card,422.88
+INV-0088,2026-05-26,D,Navi Mumbai,Member,Female,Electronic accessories,785.34,7,0.05,Cash,5222.51
+INV-0089,2026-02-14,B,Thane,Member,Female,Electronic accessories,621.55,3,0.0,Cash,1864.65
+INV-0090,2026-01-09,D,Navi Mumbai,Member,Male,Sports and travel,501.2,8,0.05,E-wallet,3809.12
+INV-0091,2026-03-09,C,Pune,Member,Male,Health and beauty,349.46,2,0.0,Cash,698.92
+INV-0092,2026-01-19,B,Thane,Member,Female,Health and beauty,93.64,5,0.0,Credit card,468.2
+INV-0093,2026-03-11,C,Pune,Normal,Male,Sports and travel,139.59,5,0.1,Cash,628.16
+INV-0094,2026-01-07,A,Mumbai,Member,Female,Sports and travel,530.1,10,0.05,E-wallet,5035.95
+INV-0095,2026-02-14,A,Mumbai,Normal,Male,Health and beauty,335.71,10,0.0,Credit card,3357.1
+INV-0096,2026-05-01,B,Thane,Normal,Male,Home and lifestyle,246.15,8,0.0,Credit card,1969.2
+INV-0097,2026-04-16,C,Pune,Normal,Male,Health and beauty,77.66,3,0.05,E-wallet,221.33
+INV-0098,2026-03-06,D,Navi Mumbai,Normal,Female,Home and lifestyle,66.51,2,0.05,Credit card,126.37
+INV-0099,2026-01-14,A,Mumbai,Member,Male,Health and beauty,352.97,8,0.1,E-wallet,2541.38
+INV-0100,2026-03-10,D,Navi Mumbai,Member,Male,Health and beauty,199.13,1,0.0,Credit card,199.13
+INV-0101,2026-02-10,D,Navi Mumbai,Normal,Female,Food and beverages,50.92,10,0.0,E-wallet,509.2
+INV-0102,2026-01-31,D,Navi Mumbai,Member,Male,Food and beverages,91.06,2,0.1,E-wallet,163.91
+INV-0103,2026-05-01,C,Pune,Member,Male,Home and lifestyle,367.44,7,0.1,E-wallet,2314.87
+INV-0104,2026-02-04,B,Thane,Member,Male,Sports and travel,181.99,10,0.15,Credit card,1546.91
+INV-0105,2026-03-18,C,Pune,Normal,Female,Home and lifestyle,170.23,1,0.05,Credit card,161.72
+INV-0106,2026-04-27,D,Navi Mumbai,Normal,Female,Electronic accessories,352.6,9,0.1,E-wallet,2856.06
+INV-0107,2026-03-23,B,Thane,Normal,Male,Home and lifestyle,222.34,7,0.0,Credit card,1556.38
+INV-0108,2026-06-01,B,Thane,Normal,Female,Sports and travel,677.49,3,0.15,Credit card,1727.6
+INV-0109,2026-04-15,A,Mumbai,Member,Female,Home and lifestyle,459.7,1,0.0,Credit card,459.7
+INV-0110,2026-03-26,C,Pune,Normal,Male,Electronic accessories,591.07,7,0.0,E-wallet,4137.49
+INV-0111,2026-06-11,D,Navi Mumbai,Normal,Female,Home and lifestyle,66.15,2,0.0,E-wallet,132.3
+INV-0112,2026-02-12,A,Mumbai,Normal,Female,Sports and travel,686.14,2,0.1,Cash,1235.05
+INV-0113,2026-02-07,C,Pune,Member,Male,Food and beverages,105.14,6,0.1,E-wallet,567.76
+INV-0114,2026-06-08,B,Thane,Member,Male,Fashion accessories,81.39,10,0.1,E-wallet,732.51
+INV-0115,2026-03-07,B,Thane,Member,Male,Fashion accessories,157.2,5,0.1,Credit card,707.4
+INV-0116,2026-03-18,B,Thane,Normal,Male,Food and beverages,135.55,6,0.15,Credit card,691.31
+INV-0117,2026-03-02,C,Pune,Normal,Male,Fashion accessories,299.83,8,0.0,E-wallet,2398.64
+INV-0118,2026-01-03,C,Pune,Member,Male,Health and beauty,146.28,7,0.05,Credit card,972.76
+INV-0119,2026-06-08,B,Thane,Normal,Female,Home and lifestyle,410.87,4,0.0,E-wallet,1643.48
+INV-0120,2026-01-09,A,Mumbai,Normal,Female,Health and beauty,272.68,5,0.1,Cash,1227.06
+INV-0121,2026-02-03,C,Pune,Normal,Male,Electronic accessories,692.93,3,0.0,Cash,2078.79
+INV-0122,2026-01-30,C,Pune,Normal,Female,Sports and travel,679.13,5,0.05,Cash,3225.87
+INV-0123,2026-04-04,B,Thane,Member,Male,Health and beauty,300.72,7,0.15,Cash,1789.28
+INV-0124,2026-05-30,C,Pune,Normal,Male,Home and lifestyle,105.61,6,0.05,Cash,601.98
+INV-0125,2026-06-06,B,Thane,Member,Female,Sports and travel,76.02,9,0.05,E-wallet,649.97
+INV-0126,2026-02-05,D,Navi Mumbai,Member,Female,Health and beauty,148.79,7,0.0,Credit card,1041.53
+INV-0127,2026-04-10,D,Navi Mumbai,Normal,Male,Food and beverages,64.92,9,0.0,E-wallet,584.28
+INV-0128,2026-06-17,D,Navi Mumbai,Member,Male,Home and lifestyle,384.02,3,0.1,E-wallet,1036.85
+INV-0129,2026-04-24,D,Navi Mumbai,Normal,Female,Electronic accessories,106.83,6,0.0,Credit card,640.98
+INV-0130,2026-04-12,A,Mumbai,Normal,Female,Health and beauty,172.24,6,0.0,Cash,1033.44
+INV-0131,2026-01-13,D,Navi Mumbai,Normal,Female,Food and beverages,180.87,10,0.0,Cash,1808.7
+INV-0132,2026-05-31,B,Thane,Member,Female,Food and beverages,215.11,9,0.0,Credit card,1935.99
+INV-0133,2026-05-19,B,Thane,Normal,Female,Home and lifestyle,51.28,3,0.0,Cash,153.84
+INV-0134,2026-03-24,A,Mumbai,Member,Female,Fashion accessories,38.94,4,0.15,Credit card,132.4
+INV-0135,2026-01-17,A,Mumbai,Normal,Male,Fashion accessories,231.56,9,0.0,Credit card,2084.04
+INV-0136,2026-06-18,A,Mumbai,Normal,Male,Sports and travel,382.46,10,0.0,E-wallet,3824.6
+INV-0137,2026-06-25,A,Mumbai,Member,Male,Food and beverages,249.71,7,0.1,E-wallet,1573.17
+INV-0138,2026-02-07,D,Navi Mumbai,Member,Female,Food and beverages,229.35,6,0.15,Credit card,1169.68
+INV-0139,2026-04-27,C,Pune,Normal,Female,Sports and travel,696.56,9,0.05,E-wallet,5955.59
+INV-0140,2026-04-21,A,Mumbai,Normal,Female,Health and beauty,274.33,9,0.0,Credit card,2468.97
+INV-0141,2026-04-20,C,Pune,Normal,Male,Sports and travel,315.19,2,0.05,Credit card,598.86
+INV-0142,2026-01-22,B,Thane,Member,Male,Health and beauty,372.27,2,0.0,Cash,744.54
+INV-0143,2026-05-24,C,Pune,Normal,Female,Fashion accessories,182.44,10,0.15,Credit card,1550.74
+INV-0144,2026-03-15,C,Pune,Normal,Male,Health and beauty,378.81,7,0.0,Cash,2651.67
+INV-0145,2026-03-31,B,Thane,Normal,Female,Fashion accessories,209.04,4,0.0,Credit card,836.16
+INV-0146,2026-06-22,B,Thane,Member,Male,Sports and travel,600.9,10,0.15,Cash,5107.65
+INV-0147,2026-03-31,B,Thane,Member,Female,Electronic accessories,656.21,5,0.05,Cash,3117.0
+INV-0148,2026-05-16,D,Navi Mumbai,Member,Male,Food and beverages,74.08,1,0.0,Credit card,74.08
+INV-0149,2026-05-26,D,Navi Mumbai,Member,Female,Electronic accessories,209.08,5,0.05,Cash,993.13
+INV-0150,2026-04-24,B,Thane,Normal,Male,Home and lifestyle,72.39,2,0.05,E-wallet,137.54
+INV-0151,2026-03-30,D,Navi Mumbai,Normal,Female,Sports and travel,234.83,9,0.0,Credit card,2113.47
+INV-0152,2026-04-12,D,Navi Mumbai,Member,Female,Home and lifestyle,350.21,1,0.0,Cash,350.21
+INV-0153,2026-03-25,C,Pune,Member,Female,Fashion accessories,238.35,5,0.05,Credit card,1132.16
+INV-0154,2026-05-09,D,Navi Mumbai,Normal,Female,Fashion accessories,69.23,9,0.0,Credit card,623.07
+INV-0155,2026-05-28,A,Mumbai,Normal,Male,Sports and travel,71.99,2,0.05,E-wallet,136.78
+INV-0156,2026-02-13,D,Navi Mumbai,Normal,Male,Electronic accessories,174.44,1,0.05,Cash,165.72
+INV-0157,2026-05-15,D,Navi Mumbai,Member,Male,Food and beverages,94.88,10,0.1,Credit card,853.92
+INV-0158,2026-05-11,C,Pune,Member,Female,Fashion accessories,123.26,3,0.0,Credit card,369.78
+INV-0159,2026-01-27,C,Pune,Member,Male,Health and beauty,384.96,3,0.0,Cash,1154.88
+INV-0160,2026-06-10,B,Thane,Normal,Male,Home and lifestyle,118.79,2,0.0,E-wallet,237.58
+INV-0161,2026-03-24,D,Navi Mumbai,Normal,Female,Health and beauty,372.7,10,0.15,Credit card,3167.95
+INV-0162,2026-06-01,A,Mumbai,Member,Male,Sports and travel,343.01,5,0.05,E-wallet,1629.3
+INV-0163,2026-04-05,A,Mumbai,Normal,Female,Electronic accessories,458.63,1,0.0,E-wallet,458.63
+INV-0164,2026-05-29,A,Mumbai,Member,Male,Home and lifestyle,317.34,7,0.1,E-wallet,1999.24
+INV-0165,2026-01-16,B,Thane,Normal,Female,Electronic accessories,576.1,9,0.0,Credit card,5184.9
+INV-0166,2026-04-23,A,Mumbai,Normal,Female,Home and lifestyle,340.76,1,0.0,Credit card,340.76
+INV-0167,2026-01-14,C,Pune,Normal,Female,Electronic accessories,397.68,6,0.15,Credit card,2028.17
+INV-0168,2026-06-18,A,Mumbai,Member,Male,Home and lifestyle,355.27,5,0.05,Cash,1687.53
+INV-0169,2026-06-02,B,Thane,Member,Male,Electronic accessories,334.39,7,0.0,E-wallet,2340.73
+INV-0170,2026-01-24,D,Navi Mumbai,Normal,Male,Health and beauty,325.0,3,0.15,Cash,828.75
+INV-0171,2026-05-05,C,Pune,Member,Female,Electronic accessories,227.82,4,0.05,Cash,865.72
+INV-0172,2026-05-19,B,Thane,Member,Male,Food and beverages,105.64,2,0.15,E-wallet,179.59
+INV-0173,2026-06-27,B,Thane,Member,Male,Home and lifestyle,219.52,3,0.0,Cash,658.56
+INV-0174,2026-06-06,D,Navi Mumbai,Normal,Male,Electronic accessories,634.62,4,0.1,Cash,2284.63
+INV-0175,2026-04-05,B,Thane,Normal,Male,Electronic accessories,871.79,8,0.0,Credit card,6974.32
+INV-0176,2026-06-04,D,Navi Mumbai,Member,Male,Home and lifestyle,287.36,3,0.0,Cash,862.08
+INV-0177,2026-02-01,D,Navi Mumbai,Normal,Female,Electronic accessories,534.72,2,0.15,Cash,909.02
+INV-0178,2026-01-24,C,Pune,Member,Male,Sports and travel,639.4,3,0.1,Credit card,1726.38
+INV-0179,2026-03-02,A,Mumbai,Normal,Female,Sports and travel,94.08,9,0.05,Credit card,804.38
+INV-0180,2026-02-07,B,Thane,Member,Female,Food and beverages,110.33,2,0.05,Credit card,209.63
+INV-0181,2026-06-07,D,Navi Mumbai,Member,Female,Health and beauty,339.2,8,0.1,Cash,2442.24
+INV-0182,2026-05-16,C,Pune,Normal,Female,Fashion accessories,256.27,9,0.15,Credit card,1960.47
+INV-0183,2026-06-13,B,Thane,Normal,Female,Electronic accessories,179.92,4,0.1,Cash,647.71
+INV-0184,2026-03-03,D,Navi Mumbai,Member,Male,Home and lifestyle,291.22,9,0.15,Credit card,2227.83
+INV-0185,2026-02-17,A,Mumbai,Member,Male,Home and lifestyle,208.77,10,0.1,Cash,1878.93
+INV-0186,2026-04-06,A,Mumbai,Normal,Female,Sports and travel,618.93,1,0.1,Credit card,557.04
+INV-0187,2026-03-27,A,Mumbai,Member,Female,Electronic accessories,277.72,2,0.15,Credit card,472.12
+INV-0188,2026-06-11,C,Pune,Member,Female,Health and beauty,103.03,8,0.1,Cash,741.82
+INV-0189,2026-01-11,D,Navi Mumbai,Normal,Male,Food and beverages,105.16,1,0.0,E-wallet,105.16
+INV-0190,2026-03-15,D,Navi Mumbai,Normal,Female,Home and lifestyle,263.03,1,0.0,E-wallet,263.03
+INV-0191,2026-04-13,C,Pune,Normal,Male,Electronic accessories,182.07,6,0.1,Credit card,983.18
+INV-0192,2026-03-10,B,Thane,Member,Male,Sports and travel,502.92,6,0.15,Cash,2564.89
+INV-0193,2026-03-17,D,Navi Mumbai,Normal,Female,Home and lifestyle,497.79,3,0.15,Cash,1269.36
+INV-0194,2026-04-20,C,Pune,Member,Male,Health and beauty,146.43,8,0.15,Credit card,995.72
+INV-0195,2026-04-22,D,Navi Mumbai,Normal,Female,Food and beverages,194.0,6,0.15,Cash,989.4
+INV-0196,2026-02-06,D,Navi Mumbai,Normal,Female,Electronic accessories,500.73,3,0.0,Cash,1502.19
+INV-0197,2026-04-09,A,Mumbai,Member,Female,Fashion accessories,241.31,6,0.05,E-wallet,1375.47
+INV-0198,2026-02-05,D,Navi Mumbai,Normal,Male,Electronic accessories,385.05,2,0.15,Credit card,654.59
+INV-0199,2026-05-08,C,Pune,Normal,Female,Fashion accessories,289.54,1,0.0,Credit card,289.54
+INV-0200,2026-06-27,C,Pune,Normal,Female,Health and beauty,200.66,10,0.05,Cash,1906.27
+INV-0201,2026-06-24,B,Thane,Normal,Male,Food and beverages,137.67,8,0.0,E-wallet,1101.36
+INV-0202,2026-06-29,A,Mumbai,Member,Male,Home and lifestyle,293.98,5,0.0,E-wallet,1469.9
+INV-0203,2026-05-07,B,Thane,Member,Male,Food and beverages,246.95,3,0.0,E-wallet,740.85
+INV-0204,2026-06-06,C,Pune,Member,Female,Sports and travel,574.34,9,0.0,Credit card,5169.06
+INV-0205,2026-04-15,D,Navi Mumbai,Member,Female,Health and beauty,298.79,9,0.1,Credit card,2420.2
+INV-0206,2026-02-02,A,Mumbai,Member,Female,Sports and travel,358.13,9,0.05,Credit card,3062.01
+INV-0207,2026-02-11,A,Mumbai,Normal,Female,Food and beverages,151.21,5,0.0,Credit card,756.05
+INV-0208,2026-02-02,C,Pune,Normal,Female,Food and beverages,96.37,9,0.05,E-wallet,823.96
+INV-0209,2026-06-18,B,Thane,Normal,Female,Home and lifestyle,473.72,3,0.0,Cash,1421.16
+INV-0210,2026-06-16,A,Mumbai,Member,Male,Food and beverages,239.45,10,0.05,E-wallet,2274.78
+INV-0211,2026-06-14,A,Mumbai,Normal,Male,Sports and travel,628.96,9,0.05,Cash,5377.61
+INV-0212,2026-04-23,D,Navi Mumbai,Normal,Male,Electronic accessories,451.91,1,0.0,Credit card,451.91
+INV-0213,2026-03-30,B,Thane,Normal,Female,Electronic accessories,577.46,6,0.05,Credit card,3291.52
+INV-0214,2026-04-26,A,Mumbai,Member,Female,Electronic accessories,278.23,2,0.05,Cash,528.64
+INV-0215,2026-03-05,A,Mumbai,Member,Male,Electronic accessories,855.22,10,0.1,E-wallet,7696.98
+INV-0216,2026-04-30,C,Pune,Normal,Male,Fashion accessories,237.23,8,0.15,Credit card,1613.16
+INV-0217,2026-03-03,A,Mumbai,Member,Male,Food and beverages,238.77,9,0.1,Cash,1934.04
+INV-0218,2026-05-18,A,Mumbai,Member,Female,Electronic accessories,485.81,8,0.05,Credit card,3692.16
+INV-0219,2026-01-12,B,Thane,Normal,Female,Electronic accessories,676.56,7,0.05,E-wallet,4499.12
+INV-0220,2026-05-10,B,Thane,Normal,Male,Electronic accessories,533.64,2,0.1,E-wallet,960.55
+INV-0221,2026-03-28,A,Mumbai,Normal,Female,Fashion accessories,293.4,7,0.05,Cash,1951.11
+INV-0222,2026-03-27,D,Navi Mumbai,Normal,Male,Home and lifestyle,68.11,1,0.0,Cash,68.11
+INV-0223,2026-04-11,B,Thane,Normal,Male,Electronic accessories,843.72,6,0.0,E-wallet,5062.32
+INV-0224,2026-04-05,D,Navi Mumbai,Normal,Female,Health and beauty,242.65,8,0.0,Credit card,1941.2
+INV-0225,2026-05-02,C,Pune,Normal,Female,Health and beauty,353.96,1,0.15,E-wallet,300.87
+INV-0226,2026-04-08,A,Mumbai,Member,Female,Home and lifestyle,266.2,9,0.15,Cash,2036.43
+INV-0227,2026-02-08,A,Mumbai,Normal,Female,Fashion accessories,40.02,6,0.1,Credit card,216.11
+INV-0228,2026-02-23,D,Navi Mumbai,Normal,Male,Health and beauty,301.86,3,0.15,E-wallet,769.74
+INV-0229,2026-03-29,D,Navi Mumbai,Normal,Male,Electronic accessories,864.48,8,0.15,E-wallet,5878.46
+INV-0230,2026-03-18,D,Navi Mumbai,Member,Male,Fashion accessories,288.69,5,0.15,Credit card,1226.93
+INV-0231,2026-03-31,B,Thane,Normal,Male,Health and beauty,293.8,6,0.1,Cash,1586.52
+INV-0232,2026-01-11,D,Navi Mumbai,Normal,Female,Sports and travel,583.76,3,0.05,Credit card,1663.72
+INV-0233,2026-02-21,D,Navi Mumbai,Normal,Male,Health and beauty,132.32,8,0.0,Cash,1058.56
+INV-0234,2026-01-13,A,Mumbai,Member,Female,Home and lifestyle,383.4,4,0.0,Cash,1533.6
+INV-0235,2026-06-24,A,Mumbai,Member,Female,Sports and travel,271.39,8,0.0,E-wallet,2171.12
+INV-0236,2026-06-16,B,Thane,Member,Male,Sports and travel,477.85,8,0.1,Credit card,3440.52
+INV-0237,2026-03-01,C,Pune,Member,Female,Health and beauty,61.3,2,0.15,Credit card,104.21
+INV-0238,2026-02-17,B,Thane,Normal,Female,Food and beverages,249.42,7,0.1,Cash,1571.35
+INV-0239,2026-04-27,C,Pune,Normal,Female,Home and lifestyle,321.25,6,0.05,E-wallet,1831.12
+INV-0240,2026-02-11,D,Navi Mumbai,Normal,Male,Electronic accessories,238.11,2,0.05,E-wallet,452.41
+INV-0241,2026-06-22,B,Thane,Member,Female,Food and beverages,196.01,5,0.15,E-wallet,833.04
+INV-0242,2026-06-21,D,Navi Mumbai,Member,Female,Sports and travel,389.78,2,0.1,Cash,701.6
+INV-0243,2026-04-09,D,Navi Mumbai,Member,Male,Electronic accessories,847.38,1,0.05,Credit card,805.01
+INV-0244,2026-03-08,C,Pune,Normal,Female,Electronic accessories,557.62,10,0.0,Cash,5576.2
+INV-0245,2026-03-21,A,Mumbai,Member,Male,Sports and travel,256.36,7,0.15,Credit card,1525.34
+INV-0246,2026-04-27,B,Thane,Normal,Male,Fashion accessories,288.7,8,0.0,E-wallet,2309.6
+INV-0247,2026-06-24,D,Navi Mumbai,Member,Male,Home and lifestyle,410.9,4,0.0,E-wallet,1643.6
+INV-0248,2026-05-21,C,Pune,Member,Female,Food and beverages,233.04,2,0.0,Cash,466.08
+INV-0249,2026-05-06,C,Pune,Member,Male,Home and lifestyle,248.83,4,0.15,Cash,846.02
+INV-0250,2026-01-15,D,Navi Mumbai,Normal,Male,Fashion accessories,171.01,8,0.15,E-wallet,1162.87
+INV-0251,2026-05-29,A,Mumbai,Member,Female,Sports and travel,222.85,1,0.0,Credit card,222.85
+INV-0252,2026-05-01,C,Pune,Member,Male,Health and beauty,62.95,1,0.0,Credit card,62.95
+INV-0253,2026-04-08,B,Thane,Normal,Male,Fashion accessories,237.94,7,0.05,Credit card,1582.3
+INV-0254,2026-06-17,A,Mumbai,Normal,Female,Health and beauty,387.09,9,0.0,Cash,3483.81
+INV-0255,2026-01-06,D,Navi Mumbai,Normal,Male,Home and lifestyle,107.31,4,0.0,E-wallet,429.24
+INV-0256,2026-04-28,D,Navi Mumbai,Normal,Female,Home and lifestyle,220.67,4,0.0,Credit card,882.68
+INV-0257,2026-06-07,B,Thane,Member,Female,Health and beauty,315.58,1,0.1,Cash,284.02
+INV-0258,2026-06-22,A,Mumbai,Member,Female,Food and beverages,166.76,8,0.15,E-wallet,1133.97
+INV-0259,2026-01-15,A,Mumbai,Member,Male,Sports and travel,340.94,9,0.0,Cash,3068.46
+INV-0260,2026-03-19,C,Pune,Member,Female,Home and lifestyle,319.06,6,0.0,Credit card,1914.36
+INV-0261,2026-06-10,C,Pune,Normal,Male,Electronic accessories,129.99,10,0.0,Cash,1299.9
+INV-0262,2026-06-28,C,Pune,Normal,Male,Health and beauty,281.68,9,0.05,Cash,2408.36
+INV-0263,2026-03-03,C,Pune,Member,Male,Sports and travel,177.68,9,0.1,E-wallet,1439.21
+INV-0264,2026-04-17,B,Thane,Member,Male,Sports and travel,645.43,9,0.1,Cash,5227.98
+INV-0265,2026-04-05,C,Pune,Member,Female,Fashion accessories,122.52,2,0.1,Cash,220.54
+INV-0266,2026-01-19,C,Pune,Member,Female,Sports and travel,491.15,10,0.0,Credit card,4911.5
+INV-0267,2026-02-18,B,Thane,Member,Male,Electronic accessories,328.61,1,0.0,Cash,328.61
+INV-0268,2026-03-14,B,Thane,Normal,Male,Sports and travel,645.68,9,0.05,E-wallet,5520.56
+INV-0269,2026-04-30,C,Pune,Member,Male,Electronic accessories,294.48,9,0.1,Credit card,2385.29
+INV-0270,2026-02-26,B,Thane,Member,Female,Electronic accessories,336.6,1,0.15,Credit card,286.11
+INV-0271,2026-04-08,D,Navi Mumbai,Member,Male,Electronic accessories,204.98,6,0.0,E-wallet,1229.88
+INV-0272,2026-04-28,C,Pune,Member,Male,Electronic accessories,705.96,8,0.1,Cash,5082.91
+INV-0273,2026-06-14,B,Thane,Member,Female,Health and beauty,236.76,3,0.15,Cash,603.74
+INV-0274,2026-02-08,A,Mumbai,Member,Female,Food and beverages,129.54,4,0.0,E-wallet,518.16
+INV-0275,2026-06-18,D,Navi Mumbai,Normal,Female,Electronic accessories,129.57,10,0.1,Cash,1166.13
+INV-0276,2026-03-15,D,Navi Mumbai,Member,Male,Food and beverages,48.43,5,0.15,Cash,205.83
+INV-0277,2026-06-08,A,Mumbai,Normal,Male,Food and beverages,152.5,4,0.0,Credit card,610.0
+INV-0278,2026-05-25,D,Navi Mumbai,Member,Female,Food and beverages,121.48,7,0.1,Credit card,765.32
+INV-0279,2026-04-14,A,Mumbai,Normal,Male,Health and beauty,397.0,1,0.0,E-wallet,397.0
+INV-0280,2026-05-08,D,Navi Mumbai,Normal,Male,Food and beverages,175.53,3,0.0,E-wallet,526.59
+INV-0281,2026-06-27,A,Mumbai,Normal,Male,Home and lifestyle,463.62,4,0.0,Cash,1854.48
+INV-0282,2026-06-18,A,Mumbai,Member,Female,Health and beauty,373.21,9,0.15,Credit card,2855.06
+INV-0283,2026-03-18,A,Mumbai,Member,Female,Fashion accessories,190.56,7,0.0,E-wallet,1333.92
+INV-0284,2026-02-05,D,Navi Mumbai,Member,Male,Health and beauty,362.75,6,0.1,Cash,1958.85
+INV-0285,2026-06-04,A,Mumbai,Normal,Male,Sports and travel,208.57,2,0.05,Cash,396.28
+INV-0286,2026-04-07,C,Pune,Normal,Female,Sports and travel,373.99,6,0.15,E-wallet,1907.35
+INV-0287,2026-01-19,D,Navi Mumbai,Member,Male,Food and beverages,203.29,5,0.0,Cash,1016.45
+INV-0288,2026-03-23,D,Navi Mumbai,Normal,Female,Health and beauty,322.2,3,0.1,Cash,869.94
+INV-0289,2026-02-03,A,Mumbai,Member,Female,Electronic accessories,444.68,5,0.0,Credit card,2223.4
+INV-0290,2026-01-07,D,Navi Mumbai,Member,Male,Home and lifestyle,299.63,7,0.0,E-wallet,2097.41
+INV-0291,2026-01-04,A,Mumbai,Normal,Male,Home and lifestyle,319.12,6,0.1,Credit card,1723.25
+INV-0292,2026-05-14,A,Mumbai,Member,Male,Health and beauty,364.41,4,0.15,Cash,1238.99
+INV-0293,2026-01-17,B,Thane,Member,Male,Electronic accessories,326.93,8,0.0,Credit card,2615.44
+INV-0294,2026-03-06,D,Navi Mumbai,Member,Male,Electronic accessories,477.07,2,0.05,E-wallet,906.43
+INV-0295,2026-04-12,B,Thane,Normal,Male,Sports and travel,128.46,5,0.0,Credit card,642.3
+INV-0296,2026-03-18,D,Navi Mumbai,Normal,Female,Electronic accessories,433.11,10,0.0,Credit card,4331.1
+INV-0297,2026-06-27,C,Pune,Normal,Female,Fashion accessories,290.61,6,0.05,Credit card,1656.48
+INV-0298,2026-01-30,D,Navi Mumbai,Member,Female,Electronic accessories,749.53,7,0.05,E-wallet,4984.37
+INV-0299,2026-03-16,A,Mumbai,Member,Male,Health and beauty,206.18,4,0.1,E-wallet,742.25
+INV-0300,2026-06-18,D,Navi Mumbai,Member,Male,Fashion accessories,202.83,4,0.05,Credit card,770.75
+INV-0301,2026-04-13,A,Mumbai,Normal,Female,Sports and travel,694.05,8,0.15,Credit card,4719.54
+INV-0302,2026-06-15,A,Mumbai,Member,Male,Food and beverages,202.64,6,0.0,Credit card,1215.84
+INV-0303,2026-05-11,D,Navi Mumbai,Member,Male,Food and beverages,47.16,5,0.0,Credit card,235.8
+INV-0304,2026-02-08,D,Navi Mumbai,Normal,Female,Sports and travel,554.3,10,0.15,Credit card,4711.55
+INV-0305,2026-02-06,A,Mumbai,Normal,Male,Electronic accessories,421.1,2,0.0,Credit card,842.2
+INV-0306,2026-01-25,D,Navi Mumbai,Normal,Male,Fashion accessories,173.1,6,0.1,Credit card,934.74
+INV-0307,2026-03-29,A,Mumbai,Member,Female,Electronic accessories,116.64,2,0.0,E-wallet,233.28
+INV-0308,2026-05-24,B,Thane,Normal,Male,Home and lifestyle,128.5,3,0.05,Cash,366.22
+INV-0309,2026-01-08,D,Navi Mumbai,Member,Male,Health and beauty,106.4,7,0.1,E-wallet,670.32
+INV-0310,2026-03-13,D,Navi Mumbai,Member,Female,Sports and travel,62.85,4,0.0,E-wallet,251.4
+INV-0311,2026-03-09,B,Thane,Normal,Male,Electronic accessories,347.31,8,0.0,E-wallet,2778.48
+INV-0312,2026-04-01,D,Navi Mumbai,Normal,Female,Home and lifestyle,226.64,2,0.05,E-wallet,430.62
+INV-0313,2026-01-31,C,Pune,Member,Male,Home and lifestyle,315.58,3,0.05,Cash,899.4
+INV-0314,2026-04-18,B,Thane,Member,Male,Electronic accessories,648.62,9,0.1,Credit card,5253.82
+INV-0315,2026-02-12,B,Thane,Normal,Male,Sports and travel,466.72,3,0.15,Cash,1190.14
+INV-0316,2026-04-02,B,Thane,Member,Male,Electronic accessories,770.43,10,0.0,Cash,7704.3
+INV-0317,2026-04-15,B,Thane,Normal,Male,Sports and travel,676.85,9,0.1,E-wallet,5482.49
+INV-0318,2026-02-26,D,Navi Mumbai,Normal,Female,Sports and travel,167.04,10,0.0,Credit card,1670.4
+INV-0319,2026-05-07,B,Thane,Member,Female,Home and lifestyle,179.9,8,0.15,Credit card,1223.32
+INV-0320,2026-05-20,C,Pune,Member,Male,Home and lifestyle,420.17,1,0.1,Cash,378.15
+INV-0321,2026-03-09,B,Thane,Normal,Female,Electronic accessories,797.34,1,0.1,Credit card,717.61
+INV-0322,2026-06-06,A,Mumbai,Normal,Female,Fashion accessories,90.62,10,0.05,E-wallet,860.89
+INV-0323,2026-03-31,B,Thane,Normal,Female,Fashion accessories,250.59,1,0.15,Credit card,213.0
+INV-0324,2026-02-04,C,Pune,Normal,Female,Electronic accessories,549.64,9,0.0,Credit card,4946.76
+INV-0325,2026-03-24,B,Thane,Member,Male,Health and beauty,351.79,4,0.0,Credit card,1407.16
+INV-0326,2026-04-26,B,Thane,Member,Female,Home and lifestyle,334.58,7,0.1,Credit card,2107.85
+INV-0327,2026-05-05,C,Pune,Normal,Female,Health and beauty,377.08,6,0.1,E-wallet,2036.23
+INV-0328,2026-05-17,A,Mumbai,Normal,Female,Health and beauty,389.97,6,0.0,Credit card,2339.82
+INV-0329,2026-05-21,B,Thane,Member,Male,Sports and travel,231.86,5,0.05,Credit card,1101.34
+INV-0330,2026-02-01,A,Mumbai,Member,Male,Food and beverages,65.41,8,0.0,Credit card,523.28
+INV-0331,2026-02-10,A,Mumbai,Normal,Female,Sports and travel,189.48,3,0.05,E-wallet,540.02
+INV-0332,2026-04-12,C,Pune,Normal,Female,Electronic accessories,147.58,3,0.0,Credit card,442.74
+INV-0333,2026-01-20,A,Mumbai,Member,Female,Health and beauty,74.27,4,0.1,E-wallet,267.37
+INV-0334,2026-04-19,D,Navi Mumbai,Member,Male,Food and beverages,46.65,6,0.0,Cash,279.9
+INV-0335,2026-03-22,B,Thane,Normal,Male,Sports and travel,117.17,2,0.0,Cash,234.34
+INV-0336,2026-05-16,D,Navi Mumbai,Member,Female,Fashion accessories,205.02,3,0.0,Credit card,615.06
+INV-0337,2026-06-07,C,Pune,Normal,Female,Health and beauty,116.7,3,0.1,Cash,315.09
+INV-0338,2026-03-31,A,Mumbai,Normal,Male,Fashion accessories,234.4,10,0.1,Cash,2109.6
+INV-0339,2026-06-03,B,Thane,Normal,Female,Electronic accessories,608.59,4,0.15,E-wallet,2069.21
+INV-0340,2026-04-11,C,Pune,Normal,Female,Fashion accessories,172.2,9,0.0,Cash,1549.8
+INV-0341,2026-01-19,D,Navi Mumbai,Member,Male,Sports and travel,132.16,8,0.15,Credit card,898.69
+INV-0342,2026-04-04,B,Thane,Member,Male,Sports and travel,610.92,10,0.1,Cash,5498.28
+INV-0343,2026-01-11,A,Mumbai,Member,Male,Home and lifestyle,80.39,5,0.0,E-wallet,401.95
+INV-0344,2026-06-29,C,Pune,Normal,Female,Health and beauty,296.55,7,0.1,E-wallet,1868.26
+INV-0345,2026-02-22,B,Thane,Member,Male,Electronic accessories,148.55,2,0.15,Credit card,252.54
+INV-0346,2026-03-04,A,Mumbai,Member,Male,Electronic accessories,652.91,4,0.0,Cash,2611.64
+INV-0347,2026-01-31,D,Navi Mumbai,Member,Female,Home and lifestyle,323.97,5,0.0,E-wallet,1619.85
+INV-0348,2026-05-13,A,Mumbai,Normal,Female,Fashion accessories,166.55,6,0.15,Credit card,849.41
+INV-0349,2026-01-08,B,Thane,Normal,Male,Health and beauty,321.2,5,0.0,Credit card,1606.0
+INV-0350,2026-05-08,A,Mumbai,Normal,Male,Electronic accessories,664.11,10,0.0,Cash,6641.1
+INV-0351,2026-01-27,D,Navi Mumbai,Member,Female,Home and lifestyle,125.1,3,0.05,E-wallet,356.53
+INV-0352,2026-01-12,A,Mumbai,Normal,Male,Food and beverages,221.03,1,0.0,Credit card,221.03
+INV-0353,2026-06-17,B,Thane,Normal,Female,Fashion accessories,281.76,1,0.15,Credit card,239.5
+INV-0354,2026-01-20,B,Thane,Normal,Female,Sports and travel,646.15,6,0.05,E-wallet,3683.05
+INV-0355,2026-04-13,A,Mumbai,Member,Male,Fashion accessories,94.14,9,0.0,Credit card,847.26
+INV-0356,2026-04-05,C,Pune,Member,Male,Electronic accessories,150.84,8,0.0,E-wallet,1206.72
+INV-0357,2026-06-01,C,Pune,Normal,Female,Health and beauty,264.18,8,0.05,E-wallet,2007.77
+INV-0358,2026-03-01,B,Thane,Normal,Female,Fashion accessories,36.69,7,0.0,Credit card,256.83
+INV-0359,2026-02-22,A,Mumbai,Member,Male,Health and beauty,175.46,5,0.0,Credit card,877.3
+INV-0360,2026-03-01,A,Mumbai,Normal,Male,Fashion accessories,223.59,2,0.0,Credit card,447.18
+INV-0361,2026-01-20,A,Mumbai,Member,Male,Home and lifestyle,93.01,3,0.1,E-wallet,251.13
+INV-0362,2026-06-29,B,Thane,Normal,Male,Fashion accessories,112.29,6,0.1,Credit card,606.37
+INV-0363,2026-05-30,C,Pune,Member,Female,Fashion accessories,54.79,4,0.0,Cash,219.16
+INV-0364,2026-05-18,B,Thane,Normal,Female,Sports and travel,358.28,7,0.0,Credit card,2507.96
+INV-0365,2026-02-10,C,Pune,Normal,Female,Sports and travel,229.61,2,0.0,Cash,459.22
+INV-0366,2026-04-12,C,Pune,Member,Male,Fashion accessories,59.17,4,0.05,Credit card,224.85
+INV-0367,2026-05-21,B,Thane,Member,Female,Food and beverages,240.18,8,0.15,Credit card,1633.22
+INV-0368,2026-02-03,A,Mumbai,Member,Male,Fashion accessories,67.19,1,0.0,Credit card,67.19
+INV-0369,2026-01-17,A,Mumbai,Member,Male,Home and lifestyle,313.75,2,0.0,Cash,627.5
+INV-0370,2026-02-13,A,Mumbai,Normal,Male,Electronic accessories,180.47,8,0.0,Credit card,1443.76
+INV-0371,2026-02-24,A,Mumbai,Member,Male,Sports and travel,497.26,3,0.05,Credit card,1417.19
+INV-0372,2026-03-04,D,Navi Mumbai,Normal,Male,Fashion accessories,44.18,10,0.15,Credit card,375.53
+INV-0373,2026-04-18,D,Navi Mumbai,Member,Female,Food and beverages,62.98,7,0.0,E-wallet,440.86
+INV-0374,2026-05-20,A,Mumbai,Normal,Male,Sports and travel,560.43,6,0.1,E-wallet,3026.32
+INV-0375,2026-06-02,C,Pune,Member,Female,Sports and travel,233.08,1,0.05,Credit card,221.43
+INV-0376,2026-02-10,A,Mumbai,Member,Female,Sports and travel,398.84,10,0.0,E-wallet,3988.4
+INV-0377,2026-05-28,B,Thane,Normal,Male,Electronic accessories,517.63,1,0.0,Cash,517.63
+INV-0378,2026-01-08,B,Thane,Normal,Female,Fashion accessories,192.02,6,0.15,E-wallet,979.3
+INV-0379,2026-01-10,B,Thane,Member,Female,Sports and travel,406.96,3,0.1,Cash,1098.79
+INV-0380,2026-06-07,B,Thane,Member,Female,Food and beverages,152.92,1,0.05,Credit card,145.27
+INV-0381,2026-02-06,B,Thane,Member,Male,Electronic accessories,128.84,3,0.15,Cash,328.54
+INV-0382,2026-01-26,C,Pune,Normal,Male,Health and beauty,379.09,7,0.15,Credit card,2255.59
+INV-0383,2026-06-16,B,Thane,Normal,Female,Fashion accessories,229.07,7,0.1,E-wallet,1443.14
+INV-0384,2026-03-20,C,Pune,Normal,Female,Fashion accessories,211.37,3,0.1,Cash,570.7
+INV-0385,2026-01-09,A,Mumbai,Member,Male,Health and beauty,381.53,7,0.15,E-wallet,2270.1
+INV-0386,2026-03-26,B,Thane,Member,Female,Health and beauty,243.6,8,0.0,Credit card,1948.8
+INV-0387,2026-04-25,C,Pune,Member,Male,Fashion accessories,203.59,2,0.05,Cash,386.82
+INV-0388,2026-01-01,B,Thane,Member,Male,Health and beauty,64.41,5,0.0,Credit card,322.05
+INV-0389,2026-03-31,D,Navi Mumbai,Normal,Female,Fashion accessories,269.41,8,0.1,Credit card,1939.75
+INV-0390,2026-01-06,B,Thane,Normal,Male,Fashion accessories,154.59,1,0.05,Cash,146.86
+INV-0391,2026-01-20,A,Mumbai,Member,Male,Electronic accessories,219.49,7,0.0,E-wallet,1536.43
+INV-0392,2026-04-22,D,Navi Mumbai,Member,Female,Health and beauty,51.16,3,0.15,Cash,130.46
+INV-0393,2026-05-19,C,Pune,Normal,Male,Fashion accessories,293.22,7,0.15,Credit card,1744.66
+INV-0394,2026-05-06,B,Thane,Member,Female,Food and beverages,55.18,10,0.15,Credit card,469.03
+INV-0395,2026-02-21,A,Mumbai,Member,Female,Sports and travel,116.08,10,0.1,Cash,1044.72
+INV-0396,2026-01-30,B,Thane,Normal,Male,Health and beauty,145.05,2,0.1,Credit card,261.09
+INV-0397,2026-02-17,D,Navi Mumbai,Normal,Male,Health and beauty,135.4,9,0.1,Credit card,1096.74
+INV-0398,2026-03-09,B,Thane,Member,Male,Sports and travel,88.55,8,0.1,E-wallet,637.56
+INV-0399,2026-06-21,A,Mumbai,Normal,Male,Fashion accessories,234.34,2,0.0,E-wallet,468.68
+INV-0400,2026-04-18,B,Thane,Normal,Female,Home and lifestyle,77.44,7,0.15,Credit card,460.77
+INV-0401,2026-05-27,C,Pune,Member,Female,Food and beverages,125.93,1,0.15,Credit card,107.04
+INV-0402,2026-01-11,B,Thane,Normal,Female,Fashion accessories,292.62,4,0.0,E-wallet,1170.48
+INV-0403,2026-03-08,D,Navi Mumbai,Normal,Female,Fashion accessories,299.28,3,0.15,Cash,763.16
+INV-0404,2026-05-14,D,Navi Mumbai,Normal,Female,Home and lifestyle,228.81,6,0.05,E-wallet,1304.22
+INV-0405,2026-05-31,D,Navi Mumbai,Member,Female,Food and beverages,129.96,3,0.15,E-wallet,331.4
+INV-0406,2026-03-09,A,Mumbai,Normal,Male,Electronic accessories,791.33,6,0.1,E-wallet,4273.18
+INV-0407,2026-06-08,D,Navi Mumbai,Normal,Female,Food and beverages,80.3,7,0.0,Credit card,562.1
+INV-0408,2026-04-06,C,Pune,Member,Male,Health and beauty,125.53,8,0.05,Credit card,954.03
+INV-0409,2026-02-04,C,Pune,Normal,Male,Electronic accessories,771.13,2,0.0,Credit card,1542.26
+INV-0410,2026-04-24,C,Pune,Member,Male,Health and beauty,190.04,2,0.0,E-wallet,380.08
+INV-0411,2026-02-10,D,Navi Mumbai,Member,Male,Home and lifestyle,440.24,1,0.15,E-wallet,374.2
+INV-0412,2026-01-08,D,Navi Mumbai,Member,Female,Fashion accessories,241.84,9,0.15,Cash,1850.08
+INV-0413,2026-02-20,A,Mumbai,Normal,Male,Fashion accessories,43.76,1,0.05,Credit card,41.57
+INV-0414,2026-04-06,D,Navi Mumbai,Normal,Male,Health and beauty,372.31,1,0.0,Cash,372.31
+INV-0415,2026-03-08,D,Navi Mumbai,Member,Male,Home and lifestyle,298.1,6,0.0,Cash,1788.6
+INV-0416,2026-02-26,D,Navi Mumbai,Member,Female,Food and beverages,78.4,10,0.0,Credit card,784.0
+INV-0417,2026-02-03,D,Navi Mumbai,Member,Female,Home and lifestyle,59.02,1,0.1,Cash,53.12
+INV-0418,2026-04-19,C,Pune,Normal,Male,Home and lifestyle,412.29,5,0.05,Credit card,1958.38
+INV-0419,2026-04-12,C,Pune,Member,Female,Fashion accessories,158.67,9,0.15,E-wallet,1213.83
+INV-0420,2026-03-18,C,Pune,Member,Male,Home and lifestyle,341.3,10,0.05,Cash,3242.35
+INV-0421,2026-06-17,C,Pune,Normal,Female,Electronic accessories,605.29,5,0.05,Cash,2875.13
+INV-0422,2026-06-19,B,Thane,Normal,Female,Food and beverages,210.11,10,0.1,E-wallet,1890.99
+INV-0423,2026-04-18,A,Mumbai,Normal,Male,Health and beauty,219.05,5,0.05,E-wallet,1040.49
+INV-0424,2026-03-29,A,Mumbai,Member,Male,Home and lifestyle,368.63,10,0.0,E-wallet,3686.3
+INV-0425,2026-02-16,C,Pune,Normal,Female,Home and lifestyle,185.09,3,0.15,Credit card,471.98
+INV-0426,2026-06-24,B,Thane,Normal,Female,Health and beauty,133.11,9,0.0,Cash,1197.99
+INV-0427,2026-03-26,C,Pune,Normal,Male,Fashion accessories,232.22,5,0.1,E-wallet,1044.99
+INV-0428,2026-06-12,C,Pune,Member,Male,Sports and travel,604.78,8,0.0,Cash,4838.24
+INV-0429,2026-01-14,A,Mumbai,Member,Female,Health and beauty,177.4,5,0.1,Cash,798.3
+INV-0430,2026-03-22,C,Pune,Member,Female,Sports and travel,691.8,8,0.0,Credit card,5534.4
+INV-0431,2026-01-02,C,Pune,Normal,Male,Health and beauty,395.19,6,0.0,Cash,2371.14
+INV-0432,2026-02-03,B,Thane,Normal,Male,Home and lifestyle,394.02,8,0.0,Credit card,3152.16
+INV-0433,2026-02-21,D,Navi Mumbai,Normal,Female,Sports and travel,305.32,1,0.15,Credit card,259.52
+INV-0434,2026-06-27,B,Thane,Normal,Male,Food and beverages,183.73,4,0.0,Cash,734.92
+INV-0435,2026-01-17,A,Mumbai,Member,Male,Sports and travel,382.14,5,0.0,Credit card,1910.7
+INV-0436,2026-04-22,D,Navi Mumbai,Member,Male,Health and beauty,227.3,9,0.05,Credit card,1943.41
+INV-0437,2026-02-28,C,Pune,Member,Female,Fashion accessories,78.69,7,0.0,Cash,550.83
+INV-0438,2026-06-16,A,Mumbai,Member,Male,Home and lifestyle,277.09,2,0.05,E-wallet,526.47
+INV-0439,2026-06-19,C,Pune,Member,Female,Home and lifestyle,330.41,10,0.0,Cash,3304.1
+INV-0440,2026-03-06,A,Mumbai,Normal,Female,Sports and travel,344.36,2,0.15,Cash,585.41
+INV-0441,2026-03-11,A,Mumbai,Member,Male,Electronic accessories,425.11,2,0.15,Cash,722.69
+INV-0442,2026-02-20,A,Mumbai,Member,Male,Electronic accessories,173.49,2,0.1,E-wallet,312.28
+INV-0443,2026-01-11,B,Thane,Normal,Female,Electronic accessories,656.82,5,0.0,E-wallet,3284.1
+INV-0444,2026-01-29,D,Navi Mumbai,Normal,Female,Electronic accessories,272.29,1,0.0,Cash,272.29
+INV-0445,2026-04-27,A,Mumbai,Normal,Male,Health and beauty,300.49,5,0.0,Credit card,1502.45
+INV-0446,2026-04-03,A,Mumbai,Normal,Male,Food and beverages,211.7,1,0.05,E-wallet,201.11
+INV-0447,2026-02-05,A,Mumbai,Member,Male,Food and beverages,219.51,1,0.0,Credit card,219.51
+INV-0448,2026-03-29,D,Navi Mumbai,Member,Female,Home and lifestyle,170.74,2,0.05,Credit card,324.41
+INV-0449,2026-04-18,D,Navi Mumbai,Member,Female,Sports and travel,233.97,7,0.1,Cash,1474.01
+INV-0450,2026-05-26,A,Mumbai,Normal,Female,Fashion accessories,62.48,10,0.1,E-wallet,562.32
+INV-0451,2026-05-05,D,Navi Mumbai,Member,Male,Electronic accessories,581.31,3,0.1,Credit card,1569.54
+INV-0452,2026-06-23,A,Mumbai,Member,Male,Food and beverages,98.63,6,0.0,E-wallet,591.78
+INV-0453,2026-03-30,A,Mumbai,Normal,Female,Sports and travel,483.5,4,0.1,E-wallet,1740.6
+INV-0454,2026-05-01,A,Mumbai,Normal,Female,Food and beverages,176.9,3,0.15,Cash,451.1
+INV-0455,2026-05-10,D,Navi Mumbai,Member,Male,Electronic accessories,277.53,5,0.0,Credit card,1387.65
+INV-0456,2026-01-23,B,Thane,Normal,Male,Food and beverages,139.11,10,0.1,Credit card,1251.99
+INV-0457,2026-04-14,A,Mumbai,Normal,Female,Sports and travel,536.95,1,0.0,E-wallet,536.95
+INV-0458,2026-05-11,A,Mumbai,Member,Male,Food and beverages,207.32,10,0.05,Credit card,1969.54
+INV-0459,2026-05-24,C,Pune,Normal,Male,Food and beverages,212.4,8,0.05,E-wallet,1614.24
+INV-0460,2026-03-29,D,Navi Mumbai,Normal,Male,Food and beverages,64.97,4,0.0,E-wallet,259.88
+INV-0461,2026-02-05,C,Pune,Normal,Female,Health and beauty,78.28,3,0.1,Credit card,211.36
+INV-0462,2026-04-28,B,Thane,Member,Male,Fashion accessories,67.0,7,0.0,Cash,469.0
+INV-0463,2026-04-26,D,Navi Mumbai,Normal,Female,Food and beverages,234.96,10,0.0,Credit card,2349.6
+INV-0464,2026-05-30,A,Mumbai,Normal,Female,Home and lifestyle,381.3,9,0.1,E-wallet,3088.53
+INV-0465,2026-06-18,B,Thane,Normal,Male,Health and beauty,333.49,2,0.1,Credit card,600.28
+INV-0466,2026-04-26,B,Thane,Member,Female,Electronic accessories,406.25,6,0.05,Credit card,2315.62
+INV-0467,2026-06-11,C,Pune,Member,Female,Health and beauty,237.21,6,0.15,Cash,1209.77
+INV-0468,2026-05-09,C,Pune,Normal,Female,Health and beauty,164.31,3,0.0,Credit card,492.93
+INV-0469,2026-03-15,D,Navi Mumbai,Normal,Female,Home and lifestyle,306.79,7,0.15,E-wallet,1825.4
+INV-0470,2026-02-21,A,Mumbai,Normal,Female,Food and beverages,123.08,1,0.0,Credit card,123.08
+INV-0471,2026-05-19,C,Pune,Member,Male,Fashion accessories,257.44,5,0.0,Credit card,1287.2
+INV-0472,2026-06-15,A,Mumbai,Normal,Female,Home and lifestyle,440.62,9,0.0,E-wallet,3965.58
+INV-0473,2026-04-17,C,Pune,Normal,Female,Health and beauty,279.22,7,0.1,Cash,1759.09
+INV-0474,2026-06-12,C,Pune,Normal,Female,Fashion accessories,199.45,8,0.0,E-wallet,1595.6
+INV-0475,2026-02-14,B,Thane,Member,Male,Electronic accessories,448.03,2,0.0,Cash,896.06
+INV-0476,2026-05-30,D,Navi Mumbai,Normal,Female,Electronic accessories,536.41,3,0.0,Credit card,1609.23
+INV-0477,2026-03-24,D,Navi Mumbai,Member,Male,Health and beauty,377.5,1,0.0,Credit card,377.5
+INV-0478,2026-02-26,C,Pune,Member,Female,Food and beverages,205.73,6,0.15,E-wallet,1049.22
+INV-0479,2026-03-31,B,Thane,Member,Female,Sports and travel,407.57,7,0.0,E-wallet,2852.99
+INV-0480,2026-05-16,C,Pune,Normal,Female,Electronic accessories,375.85,4,0.15,Cash,1277.89
+INV-0481,2026-03-04,C,Pune,Member,Male,Sports and travel,213.82,10,0.15,Credit card,1817.47
+INV-0482,2026-05-13,A,Mumbai,Normal,Male,Sports and travel,224.22,5,0.0,Credit card,1121.1
+INV-0483,2026-05-12,A,Mumbai,Member,Female,Electronic accessories,816.59,4,0.05,Cash,3103.04
+INV-0484,2026-01-27,A,Mumbai,Member,Male,Health and beauty,63.57,4,0.1,E-wallet,228.85
+INV-0485,2026-03-26,A,Mumbai,Member,Female,Health and beauty,286.98,1,0.1,Cash,258.28
+INV-0486,2026-05-28,A,Mumbai,Member,Male,Fashion accessories,245.47,9,0.0,Credit card,2209.23
+INV-0487,2026-01-05,D,Navi Mumbai,Normal,Female,Sports and travel,463.34,7,0.05,E-wallet,3081.21
+INV-0488,2026-01-12,A,Mumbai,Member,Male,Health and beauty,299.3,2,0.15,E-wallet,508.81
+INV-0489,2026-01-23,A,Mumbai,Normal,Male,Electronic accessories,725.25,5,0.15,Credit card,3082.31
+INV-0490,2026-02-26,D,Navi Mumbai,Member,Male,Health and beauty,51.09,3,0.15,E-wallet,130.28
+INV-0491,2026-05-22,C,Pune,Member,Female,Health and beauty,91.87,6,0.0,Cash,551.22
+INV-0492,2026-01-22,A,Mumbai,Normal,Female,Home and lifestyle,318.49,9,0.15,E-wallet,2436.45
+INV-0493,2026-02-11,C,Pune,Member,Female,Fashion accessories,144.35,9,0.0,E-wallet,1299.15
+INV-0494,2026-05-21,C,Pune,Normal,Female,Fashion accessories,65.37,10,0.0,Credit card,653.7
+INV-0495,2026-03-26,A,Mumbai,Normal,Female,Electronic accessories,160.53,10,0.1,E-wallet,1444.77
+INV-0496,2026-03-23,B,Thane,Normal,Male,Food and beverages,103.45,2,0.0,Credit card,206.9
+INV-0497,2026-04-04,C,Pune,Normal,Male,Health and beauty,250.3,10,0.15,Cash,2127.55
+INV-0498,2026-03-12,A,Mumbai,Normal,Female,Electronic accessories,281.86,4,0.1,E-wallet,1014.7
+INV-0499,2026-05-05,C,Pune,Member,Female,Sports and travel,356.22,6,0.05,E-wallet,2030.45
+INV-0500,2026-02-20,A,Mumbai,Normal,Female,Electronic accessories,784.15,3,0.15,E-wallet,1999.58
+INV-0501,2026-05-29,A,Mumbai,Normal,Female,Food and beverages,219.17,1,0.15,Cash,186.29
+INV-0502,2026-06-17,C,Pune,Member,Male,Home and lifestyle,452.29,9,0.1,Credit card,3663.55
+INV-0503,2026-04-29,B,Thane,Member,Male,Home and lifestyle,379.95,5,0.0,Credit card,1899.75
+INV-0504,2026-05-12,A,Mumbai,Member,Male,Health and beauty,126.0,10,0.0,Cash,1260.0
+INV-0505,2026-04-02,B,Thane,Member,Female,Home and lifestyle,476.92,3,0.1,Credit card,1287.68
+INV-0506,2026-06-21,B,Thane,Member,Male,Food and beverages,99.19,4,0.0,Credit card,396.76
+INV-0507,2026-01-27,D,Navi Mumbai,Normal,Male,Sports and travel,624.19,1,0.05,E-wallet,592.98
+INV-0508,2026-06-17,B,Thane,Member,Male,Sports and travel,478.35,6,0.15,Credit card,2439.59
+INV-0509,2026-05-04,B,Thane,Member,Female,Home and lifestyle,232.63,6,0.1,Credit card,1256.2
+INV-0510,2026-02-08,B,Thane,Member,Female,Fashion accessories,55.43,5,0.0,Credit card,277.15
+INV-0511,2026-05-04,A,Mumbai,Normal,Male,Health and beauty,122.92,6,0.0,Cash,737.52
+INV-0512,2026-01-12,B,Thane,Member,Female,Health and beauty,340.01,1,0.0,Cash,340.01
+INV-0513,2026-02-16,A,Mumbai,Normal,Female,Home and lifestyle,116.09,3,0.05,E-wallet,330.86
+INV-0514,2026-05-04,C,Pune,Member,Female,Food and beverages,89.4,10,0.1,Credit card,804.6
+INV-0515,2026-06-18,B,Thane,Normal,Female,Home and lifestyle,419.2,3,0.15,E-wallet,1068.96
+INV-0516,2026-04-07,C,Pune,Normal,Female,Sports and travel,441.78,2,0.0,Cash,883.56
+INV-0517,2026-02-08,A,Mumbai,Member,Female,Fashion accessories,173.52,9,0.1,Credit card,1405.51
+INV-0518,2026-05-04,A,Mumbai,Member,Female,Home and lifestyle,276.5,2,0.0,E-wallet,553.0
+INV-0519,2026-04-20,D,Navi Mumbai,Member,Male,Home and lifestyle,239.31,1,0.15,Credit card,203.41
+INV-0520,2026-04-19,C,Pune,Member,Male,Home and lifestyle,412.08,10,0.0,Credit card,4120.8
+INV-0521,2026-03-07,B,Thane,Member,Female,Food and beverages,103.07,9,0.1,E-wallet,834.87
+INV-0522,2026-04-07,A,Mumbai,Member,Male,Home and lifestyle,285.14,9,0.0,Credit card,2566.26
+INV-0523,2026-03-08,C,Pune,Normal,Male,Food and beverages,76.73,10,0.05,E-wallet,728.94
+INV-0524,2026-05-22,C,Pune,Normal,Female,Health and beauty,183.08,4,0.1,Credit card,659.09
+INV-0525,2026-04-12,D,Navi Mumbai,Member,Female,Electronic accessories,890.58,10,0.05,E-wallet,8460.51
+INV-0526,2026-02-24,B,Thane,Normal,Male,Sports and travel,561.19,3,0.0,E-wallet,1683.57
+INV-0527,2026-02-07,A,Mumbai,Normal,Male,Fashion accessories,138.11,1,0.0,Cash,138.11
+INV-0528,2026-01-10,A,Mumbai,Normal,Male,Electronic accessories,261.85,2,0.15,E-wallet,445.15
+INV-0529,2026-06-13,C,Pune,Normal,Male,Health and beauty,386.87,1,0.0,Cash,386.87
+INV-0530,2026-02-19,B,Thane,Member,Female,Health and beauty,375.07,9,0.05,E-wallet,3206.85
+INV-0531,2026-02-10,B,Thane,Member,Male,Health and beauty,52.98,4,0.0,Credit card,211.92
+INV-0532,2026-05-13,C,Pune,Member,Female,Health and beauty,182.25,10,0.0,Cash,1822.5
+INV-0533,2026-03-30,C,Pune,Normal,Female,Health and beauty,338.72,10,0.05,E-wallet,3217.84
+INV-0534,2026-03-08,B,Thane,Member,Male,Sports and travel,655.02,10,0.0,E-wallet,6550.2
+INV-0535,2026-01-30,A,Mumbai,Normal,Male,Home and lifestyle,82.57,5,0.05,E-wallet,392.21
+INV-0536,2026-04-28,D,Navi Mumbai,Normal,Female,Sports and travel,420.43,4,0.05,Credit card,1597.63
+INV-0537,2026-03-22,A,Mumbai,Normal,Male,Electronic accessories,135.39,4,0.0,E-wallet,541.56
+INV-0538,2026-01-24,A,Mumbai,Normal,Male,Health and beauty,339.58,4,0.05,Cash,1290.4
+INV-0539,2026-03-10,B,Thane,Member,Female,Sports and travel,260.88,4,0.15,Credit card,886.99
+INV-0540,2026-02-28,B,Thane,Member,Female,Fashion accessories,229.89,5,0.0,E-wallet,1149.45
+INV-0541,2026-06-23,C,Pune,Normal,Female,Fashion accessories,241.42,2,0.0,E-wallet,482.84
+INV-0542,2026-05-28,A,Mumbai,Normal,Male,Sports and travel,297.57,6,0.1,Cash,1606.88
+INV-0543,2026-01-14,C,Pune,Normal,Male,Sports and travel,202.14,10,0.0,E-wallet,2021.4
+INV-0544,2026-01-31,A,Mumbai,Normal,Male,Home and lifestyle,206.28,3,0.1,E-wallet,556.96
+INV-0545,2026-01-26,A,Mumbai,Normal,Male,Food and beverages,183.19,7,0.15,E-wallet,1089.98
+INV-0546,2026-05-01,C,Pune,Normal,Male,Fashion accessories,180.37,4,0.05,Cash,685.41
+INV-0547,2026-04-13,D,Navi Mumbai,Normal,Male,Sports and travel,194.74,6,0.05,Cash,1110.02
+INV-0548,2026-03-02,B,Thane,Normal,Male,Home and lifestyle,358.71,2,0.05,Cash,681.55
+INV-0549,2026-04-18,B,Thane,Normal,Female,Health and beauty,93.84,1,0.0,E-wallet,93.84
+INV-0550,2026-01-13,C,Pune,Normal,Female,Sports and travel,252.02,9,0.15,E-wallet,1927.95
+INV-0551,2026-06-11,B,Thane,Member,Male,Food and beverages,89.17,5,0.1,E-wallet,401.27
+INV-0552,2026-03-07,C,Pune,Normal,Female,Electronic accessories,375.99,9,0.15,Credit card,2876.32
+INV-0553,2026-05-28,A,Mumbai,Member,Male,Electronic accessories,791.24,10,0.0,Credit card,7912.4
+INV-0554,2026-04-08,C,Pune,Normal,Male,Health and beauty,223.76,8,0.0,E-wallet,1790.08
+INV-0555,2026-06-11,B,Thane,Normal,Female,Fashion accessories,204.75,6,0.1,Cash,1105.65
+INV-0556,2026-03-10,B,Thane,Normal,Male,Electronic accessories,267.14,6,0.05,Credit card,1522.7
+INV-0557,2026-02-12,C,Pune,Member,Female,Health and beauty,251.29,8,0.1,Cash,1809.29
+INV-0558,2026-02-12,B,Thane,Normal,Female,Health and beauty,130.59,2,0.0,Cash,261.18
+INV-0559,2026-05-15,A,Mumbai,Member,Female,Sports and travel,411.0,1,0.1,Credit card,369.9
+INV-0560,2026-02-28,B,Thane,Member,Male,Food and beverages,179.24,7,0.05,Credit card,1191.95
+INV-0561,2026-01-09,B,Thane,Normal,Male,Fashion accessories,174.59,3,0.0,Credit card,523.77
+INV-0562,2026-02-04,D,Navi Mumbai,Member,Male,Home and lifestyle,470.69,9,0.1,E-wallet,3812.59
+INV-0563,2026-03-30,D,Navi Mumbai,Normal,Female,Home and lifestyle,337.9,9,0.05,Cash,2889.04
+INV-0564,2026-03-19,D,Navi Mumbai,Member,Female,Electronic accessories,379.94,5,0.0,E-wallet,1899.7
+INV-0565,2026-06-26,B,Thane,Normal,Male,Electronic accessories,315.15,9,0.0,Credit card,2836.35
+INV-0566,2026-01-02,A,Mumbai,Normal,Female,Sports and travel,570.7,10,0.0,Credit card,5707.0
+INV-0567,2026-02-26,D,Navi Mumbai,Normal,Female,Sports and travel,219.93,7,0.1,Credit card,1385.56
+INV-0568,2026-03-14,B,Thane,Normal,Male,Home and lifestyle,394.04,10,0.05,Cash,3743.38
+INV-0569,2026-06-08,A,Mumbai,Normal,Male,Fashion accessories,71.21,2,0.1,E-wallet,128.18
+INV-0570,2026-05-17,D,Navi Mumbai,Member,Female,Fashion accessories,119.97,3,0.0,Cash,359.91
+INV-0571,2026-03-01,C,Pune,Member,Female,Electronic accessories,182.53,8,0.0,Cash,1460.24
+INV-0572,2026-04-06,D,Navi Mumbai,Normal,Female,Fashion accessories,125.61,5,0.1,Credit card,565.25
+INV-0573,2026-05-20,A,Mumbai,Normal,Female,Fashion accessories,49.85,7,0.0,Cash,348.95
+INV-0574,2026-04-09,C,Pune,Normal,Female,Sports and travel,590.08,2,0.0,E-wallet,1180.16
+INV-0575,2026-06-20,A,Mumbai,Member,Male,Fashion accessories,157.12,2,0.15,Credit card,267.1
+INV-0576,2026-05-14,C,Pune,Member,Male,Electronic accessories,210.06,1,0.15,Credit card,178.55
+INV-0577,2026-01-29,C,Pune,Member,Male,Fashion accessories,130.51,1,0.0,Credit card,130.51
+INV-0578,2026-04-12,A,Mumbai,Member,Female,Fashion accessories,245.51,10,0.0,Cash,2455.1
+INV-0579,2026-03-05,D,Navi Mumbai,Member,Male,Health and beauty,254.64,6,0.0,Cash,1527.84
+INV-0580,2026-06-29,C,Pune,Member,Female,Health and beauty,61.62,6,0.0,Credit card,369.72
+INV-0581,2026-02-19,B,Thane,Member,Male,Electronic accessories,884.97,6,0.1,Credit card,4778.84
+INV-0582,2026-05-24,B,Thane,Normal,Male,Electronic accessories,816.9,8,0.1,Cash,5881.68
+INV-0583,2026-06-03,B,Thane,Member,Female,Home and lifestyle,206.45,8,0.05,E-wallet,1569.02
+INV-0584,2026-04-04,B,Thane,Normal,Female,Sports and travel,249.23,5,0.15,E-wallet,1059.23
+INV-0585,2026-04-04,D,Navi Mumbai,Member,Male,Health and beauty,106.79,1,0.15,E-wallet,90.77
+INV-0586,2026-05-15,A,Mumbai,Normal,Female,Health and beauty,388.18,7,0.0,E-wallet,2717.26
+INV-0587,2026-01-25,C,Pune,Member,Female,Electronic accessories,416.04,6,0.0,Cash,2496.24
+INV-0588,2026-01-26,B,Thane,Member,Male,Food and beverages,86.43,8,0.0,E-wallet,691.44
+INV-0589,2026-01-13,D,Navi Mumbai,Normal,Female,Home and lifestyle,330.79,10,0.05,E-wallet,3142.51
+INV-0590,2026-01-21,A,Mumbai,Normal,Female,Food and beverages,235.69,4,0.1,Credit card,848.48
+INV-0591,2026-03-10,D,Navi Mumbai,Member,Female,Electronic accessories,731.28,1,0.15,Credit card,621.59
+INV-0592,2026-03-01,A,Mumbai,Normal,Female,Fashion accessories,289.56,2,0.0,Cash,579.12
+INV-0593,2026-05-23,B,Thane,Normal,Female,Home and lifestyle,331.4,3,0.15,E-wallet,845.07
+INV-0594,2026-02-12,C,Pune,Member,Male,Health and beauty,205.14,7,0.0,E-wallet,1435.98
+INV-0595,2026-04-01,C,Pune,Normal,Male,Health and beauty,96.94,10,0.1,Credit card,872.46
+INV-0596,2026-03-03,D,Navi Mumbai,Member,Male,Health and beauty,195.01,6,0.15,E-wallet,994.55
+INV-0597,2026-01-01,C,Pune,Member,Male,Electronic accessories,868.55,8,0.1,E-wallet,6253.56
+INV-0598,2026-03-18,A,Mumbai,Member,Female,Home and lifestyle,110.79,5,0.0,Credit card,553.95
+INV-0599,2026-05-23,A,Mumbai,Member,Female,Health and beauty,336.04,9,0.15,Cash,2570.71
+INV-0600,2026-05-30,D,Navi Mumbai,Member,Female,Electronic accessories,208.01,5,0.05,Credit card,988.05
+INV-0601,2026-01-20,C,Pune,Normal,Male,Food and beverages,161.95,10,0.0,Cash,1619.5
+INV-0602,2026-06-14,D,Navi Mumbai,Normal,Female,Health and beauty,293.03,2,0.15,E-wallet,498.15
+INV-0603,2026-04-22,D,Navi Mumbai,Normal,Female,Food and beverages,204.92,6,0.05,Cash,1168.04
+INV-0604,2026-03-20,A,Mumbai,Member,Male,Health and beauty,319.87,7,0.0,E-wallet,2239.09
+INV-0605,2026-01-13,B,Thane,Normal,Male,Electronic accessories,491.97,4,0.0,E-wallet,1967.88
+INV-0606,2026-02-03,A,Mumbai,Normal,Female,Fashion accessories,149.46,7,0.0,Credit card,1046.22
+INV-0607,2026-05-09,A,Mumbai,Normal,Female,Home and lifestyle,229.64,2,0.1,Cash,413.35
+INV-0608,2026-02-20,D,Navi Mumbai,Member,Female,Home and lifestyle,139.15,7,0.15,Cash,827.94
+INV-0609,2026-01-29,C,Pune,Normal,Male,Sports and travel,266.98,10,0.0,Credit card,2669.8
+INV-0610,2026-03-20,C,Pune,Member,Male,Fashion accessories,120.0,10,0.0,E-wallet,1200.0
+INV-0611,2026-02-21,D,Navi Mumbai,Normal,Female,Home and lifestyle,115.62,1,0.0,E-wallet,115.62
+INV-0612,2026-02-07,A,Mumbai,Normal,Female,Food and beverages,196.61,4,0.15,Credit card,668.47
+INV-0613,2026-02-23,A,Mumbai,Member,Female,Electronic accessories,449.05,1,0.05,E-wallet,426.6
+INV-0614,2026-04-07,C,Pune,Member,Male,Home and lifestyle,267.36,3,0.0,Cash,802.08
+INV-0615,2026-01-14,A,Mumbai,Normal,Female,Electronic accessories,244.57,10,0.05,Cash,2323.41
+INV-0616,2026-01-05,D,Navi Mumbai,Normal,Male,Health and beauty,137.67,6,0.0,Cash,826.02
+INV-0617,2026-05-05,D,Navi Mumbai,Member,Female,Home and lifestyle,489.48,2,0.05,Cash,930.01
+INV-0618,2026-03-05,D,Navi Mumbai,Normal,Male,Home and lifestyle,466.86,1,0.0,Credit card,466.86
+INV-0619,2026-04-01,D,Navi Mumbai,Normal,Female,Health and beauty,96.52,6,0.05,E-wallet,550.16
+INV-0620,2026-05-23,C,Pune,Normal,Female,Food and beverages,173.29,7,0.0,Cash,1213.03
+INV-0621,2026-05-14,C,Pune,Member,Male,Sports and travel,480.44,2,0.1,Cash,864.79
+INV-0622,2026-04-25,B,Thane,Member,Female,Sports and travel,681.14,10,0.05,E-wallet,6470.83
+INV-0623,2026-03-21,B,Thane,Member,Male,Home and lifestyle,293.61,4,0.0,Cash,1174.44
+INV-0624,2026-02-17,B,Thane,Normal,Female,Electronic accessories,135.61,9,0.0,E-wallet,1220.49
+INV-0625,2026-03-19,A,Mumbai,Normal,Male,Electronic accessories,801.71,7,0.1,Cash,5050.77
+INV-0626,2026-06-07,B,Thane,Normal,Female,Food and beverages,71.97,1,0.15,E-wallet,61.17
+INV-0627,2026-06-26,B,Thane,Normal,Female,Fashion accessories,217.16,6,0.0,E-wallet,1302.96
+INV-0628,2026-05-06,D,Navi Mumbai,Normal,Female,Health and beauty,273.84,3,0.1,Cash,739.37
+INV-0629,2026-04-16,B,Thane,Member,Female,Fashion accessories,43.54,1,0.05,Cash,41.36
+INV-0630,2026-05-06,A,Mumbai,Normal,Male,Fashion accessories,280.68,8,0.15,Cash,1908.62
+INV-0631,2026-03-22,D,Navi Mumbai,Normal,Female,Sports and travel,556.78,10,0.1,E-wallet,5011.02
+INV-0632,2026-05-13,A,Mumbai,Normal,Female,Sports and travel,352.42,1,0.0,E-wallet,352.42
+INV-0633,2026-03-16,D,Navi Mumbai,Normal,Male,Home and lifestyle,394.32,1,0.0,Credit card,394.32
+INV-0634,2026-01-14,C,Pune,Member,Male,Sports and travel,166.55,5,0.15,E-wallet,707.84
+INV-0635,2026-05-30,D,Navi Mumbai,Member,Male,Food and beverages,193.14,2,0.0,Credit card,386.28
+INV-0636,2026-02-21,C,Pune,Normal,Female,Sports and travel,75.94,8,0.15,Credit card,516.39
+INV-0637,2026-01-24,C,Pune,Member,Male,Health and beauty,273.49,3,0.0,E-wallet,820.47
+INV-0638,2026-06-06,C,Pune,Member,Male,Food and beverages,152.38,7,0.15,E-wallet,906.66
+INV-0639,2026-06-18,D,Navi Mumbai,Member,Female,Food and beverages,202.49,6,0.15,Cash,1032.7
+INV-0640,2026-04-25,B,Thane,Normal,Female,Health and beauty,58.47,5,0.05,Cash,277.73
+INV-0641,2026-04-28,B,Thane,Normal,Male,Fashion accessories,35.94,5,0.0,E-wallet,179.7
+INV-0642,2026-05-31,A,Mumbai,Normal,Male,Home and lifestyle,447.22,4,0.0,Credit card,1788.88
+INV-0643,2026-05-21,D,Navi Mumbai,Normal,Female,Food and beverages,168.25,1,0.0,Cash,168.25
+INV-0644,2026-02-07,B,Thane,Member,Male,Fashion accessories,49.59,6,0.0,Credit card,297.54
+INV-0645,2026-06-22,A,Mumbai,Normal,Female,Food and beverages,67.32,3,0.0,Credit card,201.96
+INV-0646,2026-04-05,C,Pune,Normal,Female,Food and beverages,64.09,5,0.05,Credit card,304.43
+INV-0647,2026-03-26,A,Mumbai,Normal,Female,Electronic accessories,466.07,2,0.05,E-wallet,885.53
+INV-0648,2026-01-23,B,Thane,Normal,Male,Home and lifestyle,76.18,10,0.15,Credit card,647.53
+INV-0649,2026-02-03,C,Pune,Normal,Male,Electronic accessories,510.82,10,0.05,Credit card,4852.79
+INV-0650,2026-01-01,B,Thane,Member,Female,Home and lifestyle,154.72,5,0.0,Credit card,773.6
+INV-0651,2026-04-16,A,Mumbai,Member,Male,Health and beauty,345.31,10,0.1,Credit card,3107.79
+INV-0652,2026-01-18,B,Thane,Normal,Male,Food and beverages,176.33,5,0.05,E-wallet,837.57
+INV-0653,2026-04-12,C,Pune,Member,Female,Food and beverages,68.34,6,0.05,Cash,389.54
+INV-0654,2026-01-10,C,Pune,Member,Male,Electronic accessories,836.27,8,0.1,Cash,6021.14
+INV-0655,2026-01-15,D,Navi Mumbai,Normal,Male,Home and lifestyle,453.17,8,0.1,E-wallet,3262.82
+INV-0656,2026-01-17,A,Mumbai,Member,Male,Fashion accessories,188.01,6,0.05,Cash,1071.66
+INV-0657,2026-06-05,C,Pune,Normal,Female,Sports and travel,460.97,3,0.15,E-wallet,1175.47
+INV-0658,2026-03-11,A,Mumbai,Normal,Female,Electronic accessories,658.32,6,0.0,Credit card,3949.92
+INV-0659,2026-05-15,B,Thane,Normal,Female,Electronic accessories,450.56,5,0.0,Cash,2252.8
+INV-0660,2026-05-10,C,Pune,Member,Male,Food and beverages,204.45,2,0.1,E-wallet,368.01
+INV-0661,2026-03-21,B,Thane,Normal,Female,Fashion accessories,125.13,8,0.15,Cash,850.88
+INV-0662,2026-05-14,B,Thane,Member,Female,Fashion accessories,227.01,8,0.1,Credit card,1634.47
+INV-0663,2026-04-30,A,Mumbai,Member,Female,Health and beauty,345.32,2,0.05,E-wallet,656.11
+INV-0664,2026-03-24,C,Pune,Member,Female,Food and beverages,163.4,5,0.0,Credit card,817.0
+INV-0665,2026-03-11,C,Pune,Member,Female,Home and lifestyle,193.62,8,0.0,Credit card,1548.96
+INV-0666,2026-01-27,A,Mumbai,Member,Male,Food and beverages,241.45,9,0.15,E-wallet,1847.09
+INV-0667,2026-03-04,C,Pune,Member,Female,Electronic accessories,196.08,5,0.15,Credit card,833.34
+INV-0668,2026-05-01,C,Pune,Member,Female,Home and lifestyle,249.64,3,0.0,Credit card,748.92
+INV-0669,2026-06-01,A,Mumbai,Normal,Male,Food and beverages,132.43,3,0.15,Credit card,337.7
+INV-0670,2026-04-30,C,Pune,Member,Female,Fashion accessories,223.92,9,0.0,E-wallet,2015.28
+INV-0671,2026-03-01,D,Navi Mumbai,Member,Female,Food and beverages,138.39,8,0.1,E-wallet,996.41
+INV-0672,2026-04-27,C,Pune,Normal,Female,Electronic accessories,401.5,6,0.05,Cash,2288.55
+INV-0673,2026-03-14,D,Navi Mumbai,Normal,Female,Food and beverages,117.05,8,0.0,E-wallet,936.4
+INV-0674,2026-05-23,A,Mumbai,Member,Male,Sports and travel,583.23,2,0.05,E-wallet,1108.14
+INV-0675,2026-03-04,D,Navi Mumbai,Member,Male,Sports and travel,437.94,4,0.15,Credit card,1489.0
+INV-0676,2026-04-22,A,Mumbai,Normal,Female,Electronic accessories,250.76,10,0.1,Cash,2256.84
+INV-0677,2026-01-30,A,Mumbai,Normal,Male,Health and beauty,375.11,10,0.1,E-wallet,3375.99
+INV-0678,2026-06-03,A,Mumbai,Member,Male,Sports and travel,172.75,7,0.0,Credit card,1209.25
+INV-0679,2026-02-05,D,Navi Mumbai,Member,Female,Health and beauty,277.66,2,0.0,E-wallet,555.32
+INV-0680,2026-05-28,B,Thane,Normal,Female,Sports and travel,400.0,7,0.15,Cash,2380.0
+INV-0681,2026-03-30,C,Pune,Member,Female,Electronic accessories,547.63,5,0.1,E-wallet,2464.34
+INV-0682,2026-05-21,D,Navi Mumbai,Member,Female,Fashion accessories,260.91,1,0.05,E-wallet,247.86
+INV-0683,2026-04-21,C,Pune,Normal,Male,Food and beverages,221.56,1,0.0,E-wallet,221.56
+INV-0684,2026-06-19,D,Navi Mumbai,Member,Male,Sports and travel,304.2,9,0.0,Cash,2737.8
+INV-0685,2026-02-09,B,Thane,Normal,Female,Home and lifestyle,223.07,6,0.1,Cash,1204.58
+INV-0686,2026-06-18,A,Mumbai,Normal,Female,Food and beverages,177.92,3,0.1,Cash,480.38
+INV-0687,2026-04-19,B,Thane,Member,Male,Health and beauty,330.14,8,0.15,E-wallet,2244.95
+INV-0688,2026-02-27,D,Navi Mumbai,Member,Male,Home and lifestyle,419.03,7,0.05,E-wallet,2786.55
+INV-0689,2026-03-10,A,Mumbai,Normal,Male,Home and lifestyle,274.17,4,0.15,Cash,932.18
+INV-0690,2026-05-29,A,Mumbai,Normal,Female,Home and lifestyle,267.47,6,0.0,Cash,1604.82
+INV-0691,2026-01-23,C,Pune,Member,Male,Sports and travel,390.85,9,0.15,E-wallet,2990.0
+INV-0692,2026-06-06,A,Mumbai,Member,Male,Health and beauty,268.13,10,0.05,E-wallet,2547.24
+INV-0693,2026-03-26,A,Mumbai,Normal,Male,Sports and travel,350.58,8,0.15,Credit card,2383.94
+INV-0694,2026-05-25,C,Pune,Normal,Female,Fashion accessories,44.36,10,0.05,E-wallet,421.42
+INV-0695,2026-06-09,D,Navi Mumbai,Member,Male,Home and lifestyle,126.09,1,0.05,Credit card,119.79
+INV-0696,2026-02-03,A,Mumbai,Normal,Male,Fashion accessories,168.98,5,0.05,Credit card,802.65
+INV-0697,2026-02-08,A,Mumbai,Normal,Male,Health and beauty,80.16,3,0.15,Cash,204.41
+INV-0698,2026-01-09,C,Pune,Normal,Female,Health and beauty,125.03,3,0.15,Cash,318.83
+INV-0699,2026-03-02,B,Thane,Normal,Female,Sports and travel,541.77,7,0.1,Cash,3413.15
+INV-0700,2026-02-12,C,Pune,Normal,Male,Food and beverages,176.66,2,0.0,Credit card,353.32
+INV-0701,2026-04-08,C,Pune,Normal,Male,Sports and travel,537.54,9,0.0,Credit card,4837.86
+INV-0702,2026-04-25,B,Thane,Normal,Male,Home and lifestyle,441.62,1,0.05,E-wallet,419.54
+INV-0703,2026-06-06,A,Mumbai,Normal,Male,Food and beverages,233.13,6,0.1,Credit card,1258.9
+INV-0704,2026-04-29,C,Pune,Member,Female,Food and beverages,97.35,10,0.1,E-wallet,876.15
+INV-0705,2026-05-21,C,Pune,Member,Female,Health and beauty,288.5,3,0.05,Cash,822.22
+INV-0706,2026-03-31,A,Mumbai,Member,Male,Sports and travel,122.53,2,0.1,Credit card,220.55
+INV-0707,2026-06-02,B,Thane,Member,Female,Food and beverages,49.86,2,0.0,E-wallet,99.72
+INV-0708,2026-06-18,A,Mumbai,Member,Female,Food and beverages,220.57,3,0.1,E-wallet,595.54
+INV-0709,2026-03-12,B,Thane,Normal,Male,Electronic accessories,321.55,2,0.1,Credit card,578.79
+INV-0710,2026-04-10,B,Thane,Normal,Female,Food and beverages,101.84,1,0.1,Credit card,91.66
+INV-0711,2026-06-06,C,Pune,Normal,Female,Fashion accessories,151.75,8,0.0,E-wallet,1214.0
+INV-0712,2026-06-07,D,Navi Mumbai,Member,Male,Food and beverages,74.49,7,0.0,E-wallet,521.43
+INV-0713,2026-03-06,C,Pune,Normal,Female,Food and beverages,52.15,2,0.15,Credit card,88.66
+INV-0714,2026-03-10,B,Thane,Member,Male,Health and beauty,270.52,1,0.1,Credit card,243.47
+INV-0715,2026-04-22,A,Mumbai,Normal,Female,Home and lifestyle,368.42,8,0.1,E-wallet,2652.62
+INV-0716,2026-05-26,B,Thane,Normal,Male,Food and beverages,123.81,8,0.0,E-wallet,990.48
+INV-0717,2026-05-17,C,Pune,Normal,Female,Sports and travel,95.32,2,0.05,Credit card,181.11
+INV-0718,2026-04-09,C,Pune,Member,Male,Health and beauty,113.12,9,0.0,E-wallet,1018.08
+INV-0719,2026-01-22,D,Navi Mumbai,Normal,Female,Food and beverages,174.28,6,0.1,Cash,941.11
+INV-0720,2026-05-06,A,Mumbai,Normal,Female,Fashion accessories,41.72,10,0.0,E-wallet,417.2
+INV-0721,2026-01-10,C,Pune,Normal,Female,Sports and travel,401.72,8,0.0,Credit card,3213.76
+INV-0722,2026-06-23,A,Mumbai,Member,Female,Sports and travel,135.64,9,0.1,Cash,1098.68
+INV-0723,2026-06-08,A,Mumbai,Member,Female,Health and beauty,90.97,1,0.1,E-wallet,81.87
+INV-0724,2026-01-25,B,Thane,Normal,Female,Food and beverages,80.31,1,0.05,E-wallet,76.29
+INV-0725,2026-02-26,A,Mumbai,Member,Female,Food and beverages,68.41,10,0.15,Credit card,581.48
+INV-0726,2026-06-25,C,Pune,Member,Male,Health and beauty,284.22,6,0.0,Cash,1705.32
+INV-0727,2026-03-12,A,Mumbai,Member,Male,Home and lifestyle,128.05,2,0.0,Cash,256.1
+INV-0728,2026-01-11,C,Pune,Member,Female,Home and lifestyle,124.25,4,0.15,E-wallet,422.45
+INV-0729,2026-01-02,D,Navi Mumbai,Member,Female,Fashion accessories,39.14,8,0.0,Cash,313.12
+INV-0730,2026-02-22,C,Pune,Member,Male,Sports and travel,503.84,8,0.0,E-wallet,4030.72
+INV-0731,2026-06-27,D,Navi Mumbai,Member,Female,Sports and travel,213.12,3,0.15,E-wallet,543.46
+INV-0732,2026-04-18,D,Navi Mumbai,Member,Female,Home and lifestyle,477.63,5,0.05,Cash,2268.74
+INV-0733,2026-05-19,A,Mumbai,Member,Male,Home and lifestyle,489.56,10,0.05,E-wallet,4650.82
+INV-0734,2026-06-25,B,Thane,Normal,Male,Electronic accessories,123.52,2,0.0,Cash,247.04
+INV-0735,2026-03-14,B,Thane,Member,Male,Health and beauty,372.16,1,0.05,Credit card,353.55
+INV-0736,2026-01-27,C,Pune,Member,Female,Home and lifestyle,412.32,8,0.0,Cash,3298.56
+INV-0737,2026-04-24,A,Mumbai,Normal,Male,Sports and travel,389.54,2,0.0,Cash,779.08
+INV-0738,2026-01-26,C,Pune,Member,Male,Fashion accessories,241.43,6,0.0,Cash,1448.58
+INV-0739,2026-01-14,D,Navi Mumbai,Normal,Female,Fashion accessories,54.49,10,0.1,Cash,490.41
+INV-0740,2026-02-19,D,Navi Mumbai,Normal,Male,Fashion accessories,137.64,3,0.1,Cash,371.63
+INV-0741,2026-03-13,C,Pune,Member,Female,Fashion accessories,43.51,10,0.0,Credit card,435.1
+INV-0742,2026-03-17,D,Navi Mumbai,Member,Female,Sports and travel,169.57,6,0.0,E-wallet,1017.42
+INV-0743,2026-02-25,B,Thane,Normal,Male,Food and beverages,129.4,9,0.1,Credit card,1048.14
+INV-0744,2026-03-25,A,Mumbai,Normal,Female,Health and beauty,194.12,4,0.0,E-wallet,776.48
+INV-0745,2026-01-11,B,Thane,Normal,Female,Home and lifestyle,454.21,7,0.0,Credit card,3179.47
+INV-0746,2026-05-07,D,Navi Mumbai,Member,Female,Sports and travel,578.22,2,0.1,E-wallet,1040.8
+INV-0747,2026-04-02,A,Mumbai,Normal,Female,Health and beauty,303.44,4,0.0,E-wallet,1213.76
+INV-0748,2026-04-28,A,Mumbai,Member,Male,Food and beverages,143.36,5,0.0,Credit card,716.8
+INV-0749,2026-06-12,B,Thane,Member,Female,Health and beauty,185.93,6,0.1,Credit card,1004.02
+INV-0750,2026-06-28,C,Pune,Member,Female,Home and lifestyle,64.72,7,0.05,E-wallet,430.39
+INV-0751,2026-01-14,C,Pune,Member,Male,Health and beauty,375.61,9,0.05,Credit card,3211.47
+INV-0752,2026-06-15,D,Navi Mumbai,Member,Female,Home and lifestyle,68.39,6,0.0,Cash,410.34
+INV-0753,2026-06-29,C,Pune,Member,Female,Fashion accessories,178.0,8,0.15,Credit card,1210.4
+INV-0754,2026-01-14,C,Pune,Member,Male,Electronic accessories,492.92,7,0.05,Credit card,3277.92
+INV-0755,2026-05-17,D,Navi Mumbai,Normal,Male,Sports and travel,380.93,2,0.1,E-wallet,685.67
+INV-0756,2026-04-28,C,Pune,Member,Female,Health and beauty,380.33,2,0.0,Credit card,760.66
+INV-0757,2026-02-12,B,Thane,Normal,Female,Electronic accessories,865.77,2,0.0,E-wallet,1731.54
+INV-0758,2026-06-10,B,Thane,Member,Male,Sports and travel,156.32,4,0.15,Credit card,531.49
+INV-0759,2026-03-16,B,Thane,Member,Female,Sports and travel,281.89,8,0.0,Cash,2255.12
+INV-0760,2026-03-29,B,Thane,Normal,Male,Home and lifestyle,340.1,7,0.15,E-wallet,2023.6
+INV-0761,2026-02-13,D,Navi Mumbai,Normal,Female,Sports and travel,254.61,3,0.05,Credit card,725.64
+INV-0762,2026-04-01,C,Pune,Normal,Male,Electronic accessories,711.19,1,0.0,Cash,711.19
+INV-0763,2026-06-27,B,Thane,Member,Female,Health and beauty,232.71,3,0.0,Cash,698.13
+INV-0764,2026-04-23,A,Mumbai,Normal,Male,Food and beverages,248.72,10,0.0,Cash,2487.2
+INV-0765,2026-02-07,B,Thane,Normal,Male,Home and lifestyle,368.21,6,0.05,E-wallet,2098.8
+INV-0766,2026-05-08,B,Thane,Member,Male,Home and lifestyle,185.7,1,0.1,Credit card,167.13
+INV-0767,2026-03-26,B,Thane,Normal,Male,Food and beverages,243.88,9,0.15,Credit card,1865.68
+INV-0768,2026-06-26,B,Thane,Member,Male,Home and lifestyle,377.84,8,0.05,Cash,2871.58
+INV-0769,2026-04-13,B,Thane,Member,Male,Health and beauty,238.35,5,0.0,Credit card,1191.75
+INV-0770,2026-05-15,A,Mumbai,Member,Male,Electronic accessories,125.13,4,0.15,Cash,425.44
+INV-0771,2026-05-12,A,Mumbai,Normal,Female,Food and beverages,155.37,8,0.0,Credit card,1242.96
+INV-0772,2026-04-12,C,Pune,Member,Male,Home and lifestyle,322.29,1,0.05,Credit card,306.18
+INV-0773,2026-03-20,D,Navi Mumbai,Normal,Female,Electronic accessories,90.0,6,0.05,Cash,513.0
+INV-0774,2026-02-11,D,Navi Mumbai,Normal,Male,Health and beauty,397.33,8,0.05,Cash,3019.71
+INV-0775,2026-03-27,A,Mumbai,Member,Male,Fashion accessories,90.06,8,0.15,Cash,612.41
+INV-0776,2026-02-14,A,Mumbai,Normal,Female,Sports and travel,468.84,5,0.1,Cash,2109.78
+INV-0777,2026-03-19,B,Thane,Normal,Male,Sports and travel,245.26,8,0.0,E-wallet,1962.08
+INV-0778,2026-03-09,D,Navi Mumbai,Normal,Male,Fashion accessories,42.11,1,0.0,Cash,42.11
+INV-0779,2026-01-31,C,Pune,Normal,Male,Sports and travel,174.8,4,0.0,Cash,699.2
+INV-0780,2026-06-10,C,Pune,Normal,Female,Home and lifestyle,266.22,7,0.05,Credit card,1770.36
+INV-0781,2026-03-23,A,Mumbai,Normal,Female,Electronic accessories,213.53,1,0.0,Credit card,213.53
+INV-0782,2026-01-13,B,Thane,Normal,Male,Food and beverages,100.9,7,0.05,E-wallet,670.99
+INV-0783,2026-06-03,A,Mumbai,Member,Male,Home and lifestyle,137.22,3,0.0,Credit card,411.66
+INV-0784,2026-05-17,C,Pune,Normal,Female,Electronic accessories,642.06,6,0.0,Cash,3852.36
+INV-0785,2026-03-29,B,Thane,Member,Female,Home and lifestyle,176.64,8,0.1,Cash,1271.81
+INV-0786,2026-06-07,B,Thane,Member,Male,Home and lifestyle,149.5,4,0.15,Credit card,508.3
+INV-0787,2026-03-31,A,Mumbai,Normal,Male,Food and beverages,212.86,1,0.1,Cash,191.57
+INV-0788,2026-03-19,D,Navi Mumbai,Member,Female,Home and lifestyle,285.4,6,0.0,Cash,1712.4
+INV-0789,2026-02-02,B,Thane,Member,Female,Health and beauty,91.25,4,0.05,Cash,346.75
+INV-0790,2026-01-05,D,Navi Mumbai,Normal,Male,Health and beauty,314.69,2,0.0,Cash,629.38
+INV-0791,2026-01-16,B,Thane,Normal,Female,Food and beverages,51.72,9,0.15,Credit card,395.66
+INV-0792,2026-02-01,A,Mumbai,Member,Female,Food and beverages,106.84,1,0.0,Cash,106.84
+INV-0793,2026-03-31,C,Pune,Normal,Female,Food and beverages,63.61,5,0.15,E-wallet,270.34
+INV-0794,2026-01-04,B,Thane,Member,Female,Home and lifestyle,306.61,2,0.15,Credit card,521.24
+INV-0795,2026-05-10,B,Thane,Normal,Male,Home and lifestyle,51.95,2,0.0,E-wallet,103.9
+INV-0796,2026-04-01,B,Thane,Normal,Male,Sports and travel,491.06,2,0.0,Cash,982.12
+INV-0797,2026-04-30,B,Thane,Member,Female,Sports and travel,132.22,6,0.0,Credit card,793.32
+INV-0798,2026-03-25,C,Pune,Normal,Female,Health and beauty,143.78,1,0.0,Credit card,143.78
+INV-0799,2026-02-27,C,Pune,Normal,Male,Sports and travel,444.25,5,0.1,Credit card,1999.12
+INV-0800,2026-02-15,B,Thane,Member,Male,Food and beverages,228.42,8,0.05,E-wallet,1735.99
+INV-0801,2026-02-06,A,Mumbai,Normal,Male,Sports and travel,340.36,2,0.0,E-wallet,680.72
+INV-0802,2026-04-04,A,Mumbai,Member,Male,Health and beauty,373.1,3,0.0,Cash,1119.3
+INV-0803,2026-03-13,D,Navi Mumbai,Normal,Male,Food and beverages,92.74,7,0.1,Credit card,584.26
+INV-0804,2026-05-11,D,Navi Mumbai,Normal,Female,Health and beauty,257.14,7,0.1,Credit card,1619.98
+INV-0805,2026-06-10,A,Mumbai,Member,Female,Food and beverages,96.39,8,0.0,Cash,771.12
+INV-0806,2026-04-08,A,Mumbai,Normal,Female,Food and beverages,147.12,1,0.0,Credit card,147.12
+INV-0807,2026-04-30,A,Mumbai,Member,Male,Food and beverages,180.52,9,0.1,E-wallet,1462.21
+INV-0808,2026-05-19,D,Navi Mumbai,Member,Female,Sports and travel,383.07,9,0.05,Credit card,3275.25
+INV-0809,2026-04-28,A,Mumbai,Member,Female,Sports and travel,348.07,7,0.1,Cash,2192.84
+INV-0810,2026-03-21,C,Pune,Normal,Male,Health and beauty,99.09,7,0.0,Cash,693.63
+INV-0811,2026-05-01,D,Navi Mumbai,Normal,Female,Health and beauty,239.36,9,0.15,E-wallet,1831.1
+INV-0812,2026-06-07,A,Mumbai,Normal,Male,Sports and travel,228.57,10,0.1,Credit card,2057.13
+INV-0813,2026-03-31,A,Mumbai,Member,Male,Food and beverages,166.05,3,0.05,Credit card,473.24
+INV-0814,2026-03-31,A,Mumbai,Member,Female,Sports and travel,280.89,6,0.1,Cash,1516.81
+INV-0815,2026-03-20,B,Thane,Member,Male,Health and beauty,152.36,2,0.0,Cash,304.72
+INV-0816,2026-05-26,A,Mumbai,Normal,Male,Home and lifestyle,196.75,8,0.1,Cash,1416.6
+INV-0817,2026-05-27,D,Navi Mumbai,Normal,Male,Home and lifestyle,60.01,6,0.1,E-wallet,324.05
+INV-0818,2026-05-08,A,Mumbai,Normal,Female,Sports and travel,124.04,4,0.05,E-wallet,471.35
+INV-0819,2026-06-12,C,Pune,Member,Female,Electronic accessories,874.93,4,0.1,Credit card,3149.75
+INV-0820,2026-02-27,C,Pune,Member,Female,Food and beverages,105.95,10,0.1,E-wallet,953.55
+INV-0821,2026-04-20,C,Pune,Member,Male,Electronic accessories,135.16,9,0.1,Cash,1094.8
+INV-0822,2026-03-22,C,Pune,Member,Male,Home and lifestyle,411.86,7,0.15,Credit card,2450.57
+INV-0823,2026-01-05,C,Pune,Member,Male,Home and lifestyle,281.92,9,0.0,Cash,2537.28
+INV-0824,2026-04-22,D,Navi Mumbai,Member,Female,Electronic accessories,848.47,9,0.15,Credit card,6490.8
+INV-0825,2026-04-16,D,Navi Mumbai,Normal,Female,Fashion accessories,98.7,5,0.1,E-wallet,444.15
+INV-0826,2026-03-07,B,Thane,Member,Male,Sports and travel,230.84,5,0.0,Cash,1154.2
+INV-0827,2026-04-29,A,Mumbai,Normal,Male,Fashion accessories,85.86,4,0.05,Credit card,326.27
+INV-0828,2026-03-08,A,Mumbai,Normal,Female,Fashion accessories,77.23,3,0.0,E-wallet,231.69
+INV-0829,2026-01-22,A,Mumbai,Normal,Male,Health and beauty,214.9,1,0.0,Cash,214.9
+INV-0830,2026-02-05,D,Navi Mumbai,Member,Female,Electronic accessories,630.77,2,0.1,E-wallet,1135.39
+INV-0831,2026-03-06,A,Mumbai,Normal,Female,Home and lifestyle,348.9,10,0.15,Cash,2965.65
+INV-0832,2026-03-02,A,Mumbai,Normal,Female,Electronic accessories,350.01,10,0.1,Cash,3150.09
+INV-0833,2026-04-15,A,Mumbai,Normal,Female,Fashion accessories,91.74,5,0.1,Credit card,412.83
+INV-0834,2026-04-19,C,Pune,Normal,Female,Health and beauty,381.54,6,0.15,Credit card,1945.85
+INV-0835,2026-01-06,B,Thane,Member,Female,Electronic accessories,469.68,6,0.05,E-wallet,2677.18
+INV-0836,2026-06-25,B,Thane,Member,Female,Electronic accessories,533.24,5,0.05,Credit card,2532.89
+INV-0837,2026-03-19,D,Navi Mumbai,Member,Female,Food and beverages,231.51,7,0.05,Credit card,1539.54
+INV-0838,2026-01-09,B,Thane,Normal,Female,Fashion accessories,277.71,6,0.1,Credit card,1499.63
+INV-0839,2026-01-26,D,Navi Mumbai,Member,Male,Health and beauty,188.67,6,0.1,E-wallet,1018.82
+INV-0840,2026-04-27,A,Mumbai,Member,Female,Electronic accessories,425.11,9,0.05,E-wallet,3634.69
+INV-0841,2026-04-13,B,Thane,Member,Male,Health and beauty,199.63,3,0.0,Credit card,598.89
+INV-0842,2026-06-02,A,Mumbai,Normal,Male,Food and beverages,77.35,9,0.0,Credit card,696.15
+INV-0843,2026-03-25,D,Navi Mumbai,Normal,Female,Health and beauty,88.06,3,0.15,Cash,224.55
+INV-0844,2026-02-27,D,Navi Mumbai,Member,Female,Electronic accessories,229.15,7,0.15,E-wallet,1363.44
+INV-0845,2026-06-29,B,Thane,Member,Female,Food and beverages,244.7,4,0.05,Credit card,929.86
+INV-0846,2026-02-13,D,Navi Mumbai,Member,Female,Home and lifestyle,167.07,2,0.05,E-wallet,317.43
+INV-0847,2026-02-27,D,Navi Mumbai,Member,Female,Sports and travel,589.44,8,0.0,Credit card,4715.52
+INV-0848,2026-02-22,C,Pune,Member,Male,Health and beauty,217.9,3,0.1,E-wallet,588.33
+INV-0849,2026-03-16,B,Thane,Normal,Female,Sports and travel,175.44,3,0.0,E-wallet,526.32
+INV-0850,2026-01-03,D,Navi Mumbai,Normal,Female,Fashion accessories,132.95,8,0.0,Credit card,1063.6
+INV-0851,2026-06-02,D,Navi Mumbai,Normal,Female,Health and beauty,116.4,7,0.1,Cash,733.32
+INV-0852,2026-04-01,A,Mumbai,Member,Female,Food and beverages,113.24,4,0.1,Credit card,407.66
+INV-0853,2026-05-24,D,Navi Mumbai,Member,Female,Electronic accessories,881.57,6,0.0,Credit card,5289.42
+INV-0854,2026-02-03,B,Thane,Member,Male,Home and lifestyle,271.78,6,0.1,E-wallet,1467.61
+INV-0855,2026-02-02,D,Navi Mumbai,Normal,Male,Fashion accessories,104.01,6,0.0,E-wallet,624.06
+INV-0856,2026-03-09,C,Pune,Normal,Male,Sports and travel,241.07,5,0.15,Cash,1024.55
+INV-0857,2026-06-18,C,Pune,Normal,Female,Health and beauty,398.04,3,0.15,Cash,1015.0
+INV-0858,2026-03-08,B,Thane,Member,Male,Food and beverages,92.12,1,0.1,Credit card,82.91
+INV-0859,2026-05-05,A,Mumbai,Normal,Male,Sports and travel,86.11,6,0.15,Cash,439.16
+INV-0860,2026-02-16,B,Thane,Member,Male,Food and beverages,116.67,4,0.05,E-wallet,443.35
+INV-0861,2026-05-27,B,Thane,Member,Male,Home and lifestyle,499.1,1,0.15,Cash,424.24
+INV-0862,2026-03-14,B,Thane,Member,Male,Sports and travel,493.22,6,0.0,Credit card,2959.32
+INV-0863,2026-06-18,A,Mumbai,Normal,Male,Electronic accessories,206.1,2,0.1,E-wallet,370.98
+INV-0864,2026-06-17,C,Pune,Normal,Male,Home and lifestyle,346.1,6,0.0,E-wallet,2076.6
+INV-0865,2026-01-15,B,Thane,Member,Male,Fashion accessories,263.77,5,0.05,Cash,1252.91
+INV-0866,2026-01-06,D,Navi Mumbai,Member,Female,Electronic accessories,225.97,7,0.0,Credit card,1581.79
+INV-0867,2026-03-18,D,Navi Mumbai,Normal,Male,Electronic accessories,610.68,3,0.0,E-wallet,1832.04
+INV-0868,2026-04-05,C,Pune,Member,Male,Health and beauty,257.26,6,0.0,Credit card,1543.56
+INV-0869,2026-01-24,D,Navi Mumbai,Normal,Male,Sports and travel,231.83,10,0.1,E-wallet,2086.47
+INV-0870,2026-05-12,B,Thane,Normal,Male,Sports and travel,463.64,2,0.0,E-wallet,927.28
+INV-0871,2026-05-15,B,Thane,Member,Male,Health and beauty,287.05,3,0.1,Credit card,775.04
+INV-0872,2026-02-08,D,Navi Mumbai,Member,Male,Food and beverages,230.98,8,0.05,Cash,1755.45
+INV-0873,2026-01-12,D,Navi Mumbai,Member,Male,Electronic accessories,546.2,9,0.0,Credit card,4915.8
+INV-0874,2026-04-01,A,Mumbai,Normal,Female,Sports and travel,482.95,10,0.05,E-wallet,4588.02
+INV-0875,2026-02-16,A,Mumbai,Normal,Female,Food and beverages,196.81,8,0.0,Cash,1574.48
+INV-0876,2026-06-21,D,Navi Mumbai,Normal,Male,Health and beauty,147.15,10,0.1,Credit card,1324.35
+INV-0877,2026-06-22,B,Thane,Member,Male,Fashion accessories,84.05,10,0.05,E-wallet,798.47
+INV-0878,2026-06-17,A,Mumbai,Normal,Male,Food and beverages,125.96,1,0.0,E-wallet,125.96
+INV-0879,2026-03-19,D,Navi Mumbai,Normal,Male,Health and beauty,387.69,10,0.1,Credit card,3489.21
+INV-0880,2026-01-05,A,Mumbai,Member,Female,Fashion accessories,70.81,4,0.0,Cash,283.24
+INV-0881,2026-06-10,D,Navi Mumbai,Member,Female,Health and beauty,92.26,4,0.1,Credit card,332.14
+INV-0882,2026-02-12,D,Navi Mumbai,Member,Male,Fashion accessories,160.61,1,0.0,Credit card,160.61
+INV-0883,2026-02-21,D,Navi Mumbai,Normal,Male,Food and beverages,221.26,10,0.0,Cash,2212.6
+INV-0884,2026-05-07,C,Pune,Normal,Female,Food and beverages,66.05,7,0.1,Credit card,416.11
+INV-0885,2026-03-01,D,Navi Mumbai,Member,Female,Sports and travel,388.55,10,0.1,Credit card,3496.95
+INV-0886,2026-01-30,C,Pune,Normal,Male,Home and lifestyle,78.58,7,0.1,Credit card,495.05
+INV-0887,2026-03-30,D,Navi Mumbai,Normal,Female,Food and beverages,78.07,4,0.1,E-wallet,281.05
+INV-0888,2026-06-18,B,Thane,Normal,Female,Home and lifestyle,459.08,6,0.15,Credit card,2341.31
+INV-0889,2026-02-11,D,Navi Mumbai,Member,Male,Sports and travel,593.17,6,0.1,E-wallet,3203.12
+INV-0890,2026-02-10,A,Mumbai,Normal,Female,Health and beauty,213.84,3,0.0,Credit card,641.52
+INV-0891,2026-01-05,D,Navi Mumbai,Normal,Male,Electronic accessories,272.47,9,0.0,Credit card,2452.23
+INV-0892,2026-01-17,B,Thane,Normal,Male,Fashion accessories,254.41,9,0.0,Cash,2289.69
+INV-0893,2026-03-29,B,Thane,Normal,Female,Food and beverages,160.21,8,0.05,E-wallet,1217.6
+INV-0894,2026-06-21,C,Pune,Member,Female,Fashion accessories,261.15,9,0.15,Credit card,1997.8
+INV-0895,2026-01-27,D,Navi Mumbai,Member,Female,Food and beverages,244.81,10,0.15,Cash,2080.88
+INV-0896,2026-04-24,A,Mumbai,Normal,Female,Fashion accessories,276.41,3,0.05,Cash,787.77
+INV-0897,2026-04-23,C,Pune,Normal,Female,Electronic accessories,751.71,2,0.0,Cash,1503.42
+INV-0898,2026-03-10,D,Navi Mumbai,Normal,Male,Electronic accessories,315.14,3,0.0,Credit card,945.42
+INV-0899,2026-02-28,B,Thane,Member,Male,Fashion accessories,234.6,9,0.1,Credit card,1900.26
+INV-0900,2026-01-08,D,Navi Mumbai,Normal,Female,Sports and travel,669.18,9,0.05,Cash,5721.49
+INV-0901,2026-04-22,A,Mumbai,Member,Male,Food and beverages,114.35,7,0.0,Cash,800.45
+INV-0902,2026-04-18,B,Thane,Normal,Male,Home and lifestyle,76.01,9,0.05,E-wallet,649.89
+INV-0903,2026-06-06,C,Pune,Member,Male,Electronic accessories,86.48,5,0.15,Credit card,367.54
+INV-0904,2026-06-28,B,Thane,Normal,Male,Home and lifestyle,330.96,10,0.1,Cash,2978.64
+INV-0905,2026-02-02,C,Pune,Normal,Female,Food and beverages,52.58,6,0.1,Cash,283.93
+INV-0906,2026-01-08,C,Pune,Normal,Female,Home and lifestyle,203.32,3,0.0,Credit card,609.96
+INV-0907,2026-03-08,D,Navi Mumbai,Normal,Female,Home and lifestyle,99.7,1,0.05,Cash,94.72
+INV-0908,2026-03-28,A,Mumbai,Member,Female,Sports and travel,250.7,1,0.1,Credit card,225.63
+INV-0909,2026-04-07,C,Pune,Member,Female,Electronic accessories,626.88,10,0.0,Credit card,6268.8
+INV-0910,2026-04-16,B,Thane,Member,Female,Electronic accessories,452.53,3,0.1,Cash,1221.83
+INV-0911,2026-04-05,D,Navi Mumbai,Normal,Male,Fashion accessories,161.21,8,0.0,Credit card,1289.68
+INV-0912,2026-04-17,D,Navi Mumbai,Member,Female,Health and beauty,192.43,8,0.1,E-wallet,1385.5
+INV-0913,2026-05-16,B,Thane,Member,Female,Sports and travel,515.14,3,0.15,Credit card,1313.61
+INV-0914,2026-01-31,D,Navi Mumbai,Normal,Female,Food and beverages,198.03,9,0.05,Cash,1693.16
+INV-0915,2026-01-31,C,Pune,Normal,Male,Home and lifestyle,180.32,9,0.0,Credit card,1622.88
+INV-0916,2026-05-31,C,Pune,Normal,Female,Electronic accessories,478.46,3,0.0,Credit card,1435.38
+INV-0917,2026-02-01,C,Pune,Normal,Female,Fashion accessories,83.52,8,0.0,Cash,668.16
+INV-0918,2026-03-28,D,Navi Mumbai,Normal,Male,Sports and travel,426.76,10,0.1,E-wallet,3840.84
+INV-0919,2026-06-20,B,Thane,Normal,Female,Fashion accessories,168.76,8,0.1,E-wallet,1215.07
+INV-0920,2026-04-10,C,Pune,Member,Male,Food and beverages,208.96,10,0.1,Credit card,1880.64
+INV-0921,2026-02-12,A,Mumbai,Member,Male,Health and beauty,360.42,5,0.0,E-wallet,1802.1
+INV-0922,2026-05-19,A,Mumbai,Member,Female,Health and beauty,241.37,4,0.15,Credit card,820.66
+INV-0923,2026-01-05,A,Mumbai,Normal,Female,Food and beverages,179.94,9,0.0,Cash,1619.46
+INV-0924,2026-04-13,D,Navi Mumbai,Member,Male,Food and beverages,210.42,10,0.05,Cash,1998.99
+INV-0925,2026-03-23,C,Pune,Normal,Male,Sports and travel,175.53,1,0.15,Cash,149.2
+INV-0926,2026-02-16,A,Mumbai,Normal,Female,Food and beverages,156.06,5,0.0,Cash,780.3
+INV-0927,2026-03-25,C,Pune,Member,Female,Sports and travel,494.31,1,0.15,E-wallet,420.16
+INV-0928,2026-04-16,A,Mumbai,Normal,Male,Electronic accessories,399.75,6,0.0,Credit card,2398.5
+INV-0929,2026-03-02,A,Mumbai,Normal,Male,Food and beverages,86.52,10,0.15,Cash,735.42
+INV-0930,2026-01-17,C,Pune,Normal,Female,Food and beverages,110.26,9,0.1,Credit card,893.11
+INV-0931,2026-03-05,B,Thane,Member,Male,Food and beverages,100.18,10,0.0,E-wallet,1001.8
+INV-0932,2026-02-06,D,Navi Mumbai,Normal,Female,Sports and travel,113.7,9,0.0,Cash,1023.3
+INV-0933,2026-06-08,D,Navi Mumbai,Normal,Female,Home and lifestyle,253.28,1,0.1,Cash,227.95
+INV-0934,2026-03-31,A,Mumbai,Member,Male,Sports and travel,234.91,5,0.1,Cash,1057.1
+INV-0935,2026-01-23,B,Thane,Normal,Female,Health and beauty,232.27,2,0.05,Cash,441.31
+INV-0936,2026-06-24,C,Pune,Normal,Male,Sports and travel,194.94,9,0.05,E-wallet,1666.74
+INV-0937,2026-02-23,D,Navi Mumbai,Normal,Male,Electronic accessories,281.66,6,0.05,Cash,1605.46
+INV-0938,2026-01-02,B,Thane,Member,Female,Health and beauty,372.01,10,0.1,Credit card,3348.09
+INV-0939,2026-01-08,D,Navi Mumbai,Normal,Female,Sports and travel,404.4,2,0.15,Credit card,687.48
+INV-0940,2026-02-01,D,Navi Mumbai,Normal,Male,Home and lifestyle,211.08,3,0.0,Cash,633.24
+INV-0941,2026-06-24,D,Navi Mumbai,Normal,Female,Food and beverages,90.41,1,0.05,Cash,85.89
+INV-0942,2026-01-10,C,Pune,Normal,Male,Health and beauty,119.61,8,0.05,E-wallet,909.04
+INV-0943,2026-03-13,B,Thane,Normal,Female,Food and beverages,85.2,7,0.0,E-wallet,596.4
+INV-0944,2026-02-14,B,Thane,Member,Female,Health and beauty,305.97,10,0.15,E-wallet,2600.75
+INV-0945,2026-05-14,A,Mumbai,Normal,Female,Fashion accessories,103.8,10,0.0,E-wallet,1038.0
+INV-0946,2026-06-24,A,Mumbai,Normal,Female,Health and beauty,283.98,10,0.05,Credit card,2697.81
+INV-0947,2026-02-01,A,Mumbai,Normal,Male,Electronic accessories,434.69,7,0.05,Credit card,2890.69
+INV-0948,2026-05-17,A,Mumbai,Normal,Male,Health and beauty,120.84,5,0.1,Cash,543.78
+INV-0949,2026-02-27,D,Navi Mumbai,Normal,Female,Fashion accessories,123.7,10,0.0,Cash,1237.0
+INV-0950,2026-01-08,B,Thane,Normal,Male,Fashion accessories,122.24,2,0.0,Cash,244.48
+INV-0951,2026-03-29,C,Pune,Member,Male,Electronic accessories,282.67,8,0.0,E-wallet,2261.36
+INV-0952,2026-01-25,B,Thane,Normal,Female,Food and beverages,204.03,10,0.1,Cash,1836.27
+INV-0953,2026-01-16,A,Mumbai,Normal,Female,Food and beverages,122.37,2,0.0,Credit card,244.74
+INV-0954,2026-01-14,D,Navi Mumbai,Normal,Male,Food and beverages,65.87,1,0.15,Credit card,55.99
+INV-0955,2026-06-18,A,Mumbai,Member,Male,Home and lifestyle,388.38,4,0.15,Credit card,1320.49
+INV-0956,2026-03-28,D,Navi Mumbai,Member,Male,Sports and travel,623.16,10,0.0,E-wallet,6231.6
+INV-0957,2026-06-02,C,Pune,Member,Female,Home and lifestyle,136.62,2,0.0,E-wallet,273.24
+INV-0958,2026-05-04,B,Thane,Normal,Female,Health and beauty,223.2,6,0.1,Cash,1205.28
+INV-0959,2026-04-22,B,Thane,Normal,Male,Food and beverages,57.4,5,0.15,E-wallet,243.95
+INV-0960,2026-03-16,B,Thane,Normal,Female,Fashion accessories,159.42,10,0.05,E-wallet,1514.49
+INV-0961,2026-04-19,B,Thane,Normal,Female,Food and beverages,93.66,9,0.0,Cash,842.94
+INV-0962,2026-06-03,B,Thane,Normal,Male,Food and beverages,115.02,8,0.1,E-wallet,828.14
+INV-0963,2026-01-11,C,Pune,Normal,Female,Sports and travel,270.32,2,0.1,Cash,486.58
+INV-0964,2026-03-03,B,Thane,Normal,Male,Health and beauty,122.9,10,0.0,E-wallet,1229.0
+INV-0965,2026-01-03,D,Navi Mumbai,Member,Male,Fashion accessories,141.08,1,0.05,Cash,134.03
+INV-0966,2026-04-03,A,Mumbai,Member,Female,Fashion accessories,112.0,4,0.15,Cash,380.8
+INV-0967,2026-03-28,B,Thane,Member,Female,Electronic accessories,222.8,5,0.0,Cash,1114.0
+INV-0968,2026-06-23,A,Mumbai,Member,Male,Fashion accessories,258.36,2,0.0,E-wallet,516.72
+INV-0969,2026-03-03,A,Mumbai,Normal,Male,Electronic accessories,847.61,5,0.1,E-wallet,3814.25
+INV-0970,2026-01-17,B,Thane,Member,Female,Home and lifestyle,489.7,10,0.1,Cash,4407.3
+INV-0971,2026-06-03,B,Thane,Normal,Female,Fashion accessories,176.13,6,0.05,Cash,1003.94
+INV-0972,2026-03-05,B,Thane,Member,Male,Home and lifestyle,182.38,3,0.05,Cash,519.78
+INV-0973,2026-01-17,D,Navi Mumbai,Member,Male,Fashion accessories,227.73,8,0.15,E-wallet,1548.56
+INV-0974,2026-04-06,C,Pune,Normal,Male,Sports and travel,392.09,3,0.05,Credit card,1117.46
+INV-0975,2026-02-23,C,Pune,Member,Female,Home and lifestyle,230.43,10,0.0,Credit card,2304.3
+INV-0976,2026-05-27,B,Thane,Member,Male,Sports and travel,199.9,7,0.1,Credit card,1259.37
+INV-0977,2026-05-13,A,Mumbai,Normal,Female,Fashion accessories,234.18,5,0.1,E-wallet,1053.81
+INV-0978,2026-04-26,A,Mumbai,Normal,Male,Sports and travel,387.85,6,0.1,Credit card,2094.39
+INV-0979,2026-02-15,C,Pune,Normal,Female,Sports and travel,262.89,7,0.0,Credit card,1840.23
+INV-0980,2026-05-12,A,Mumbai,Member,Male,Electronic accessories,819.21,5,0.15,Cash,3481.64
+INV-0981,2026-02-21,A,Mumbai,Normal,Female,Food and beverages,59.63,1,0.15,E-wallet,50.69
+INV-0982,2026-06-04,C,Pune,Member,Male,Electronic accessories,328.23,5,0.0,Cash,1641.15
+INV-0983,2026-05-29,C,Pune,Member,Male,Electronic accessories,754.29,7,0.1,E-wallet,4752.03
+INV-0984,2026-03-01,B,Thane,Normal,Male,Sports and travel,205.65,4,0.1,Credit card,740.34
+INV-0985,2026-02-23,A,Mumbai,Normal,Male,Electronic accessories,773.56,7,0.1,E-wallet,4873.43
+INV-0986,2026-01-03,A,Mumbai,Normal,Male,Electronic accessories,193.94,3,0.05,Credit card,552.73
+INV-0987,2026-03-18,B,Thane,Normal,Female,Sports and travel,332.46,7,0.15,E-wallet,1978.14
+INV-0988,2026-06-11,A,Mumbai,Normal,Male,Fashion accessories,75.73,6,0.15,Cash,386.22
+INV-0989,2026-01-28,D,Navi Mumbai,Normal,Male,Food and beverages,154.57,4,0.1,E-wallet,556.45
+INV-0990,2026-01-09,C,Pune,Normal,Female,Food and beverages,80.14,9,0.0,Cash,721.26
+INV-0991,2026-02-22,B,Thane,Member,Male,Food and beverages,231.83,7,0.05,E-wallet,1541.67
+INV-0992,2026-02-13,A,Mumbai,Normal,Male,Sports and travel,96.77,9,0.0,Credit card,870.93
+INV-0993,2026-01-18,B,Thane,Normal,Female,Food and beverages,71.47,7,0.1,Cash,450.26
+INV-0994,2026-06-04,B,Thane,Normal,Female,Electronic accessories,434.4,8,0.0,E-wallet,3475.2
+INV-0995,2026-01-17,D,Navi Mumbai,Normal,Female,Electronic accessories,245.4,3,0.1,E-wallet,662.58
+INV-0996,2026-05-28,C,Pune,Member,Female,Home and lifestyle,445.66,8,0.1,Credit card,3208.75
+INV-0997,2026-06-06,D,Navi Mumbai,Member,Male,Electronic accessories,654.26,5,0.1,Cash,2944.17
+INV-0998,2026-06-18,B,Thane,Member,Female,Home and lifestyle,379.96,8,0.1,Credit card,2735.71
+INV-0999,2026-06-10,A,Mumbai,Normal,Female,Fashion accessories,269.67,3,0.05,E-wallet,768.56
+INV-1000,2026-04-05,B,Thane,Member,Female,Sports and travel,323.22,9,0.0,E-wallet,2908.98

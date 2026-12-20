@@ -1,0 +1,51 @@
+ProductID,ProductName,Category,UnitPrice
+1001,Laptop,Electronics,12740
+1002,Wireless Mouse,Electronics,28060
+1003,Keyboard,Electronics,67650
+1004,Monitor,Electronics,54380
+1005,Headphones,Electronics,8560
+1006,Webcam,Electronics,37640
+1007,Printer,Electronics,42510
+1008,USB Hub,Electronics,66130
+1009,Tablet,Electronics,26190
+1010,Speaker,Electronics,64900
+1011,Office Chair,Furniture,9360
+1012,Study Desk,Furniture,33700
+1013,Bookshelf,Furniture,27700
+1014,Desk Lamp,Furniture,780
+1015,Filing Cabinet,Furniture,23010
+1016,Sofa,Furniture,15900
+1017,Coffee Table,Furniture,5860
+1018,Storage Rack,Furniture,28430
+1019,Footrest,Furniture,26650
+1020,Drawer Unit,Furniture,22050
+1021,Notebook Pack,Stationery,1030
+1022,Pen Set,Stationery,1970
+1023,Printer Paper,Stationery,2120
+1024,Whiteboard,Stationery,110
+1025,Markers,Stationery,2200
+1026,Sticky Notes,Stationery,820
+1027,File Folder,Stationery,30
+1028,Stapler,Stationery,1030
+1029,Diary,Stationery,1460
+1030,Pencil Box,Stationery,1930
+1031,Mixer Grinder,Home Appliances,23350
+1032,Electric Kettle,Home Appliances,6520
+1033,Toaster,Home Appliances,27570
+1034,Vacuum Cleaner,Home Appliances,3280
+1035,Air Purifier,Home Appliances,19390
+1036,Iron,Home Appliances,14270
+1037,Water Dispenser,Home Appliances,20140
+1038,Ceiling Fan,Home Appliances,26290
+1039,Room Heater,Home Appliances,26380
+1040,Rice Cooker,Home Appliances,17160
+1041,Laptop Bag,Accessories,790
+1042,Phone Case,Accessories,7600
+1043,Power Bank,Accessories,310
+1044,HDMI Cable,Accessories,3640
+1045,Screen Guard,Accessories,2470
+1046,Smart Watch Strap,Accessories,5680
+1047,Adapter,Accessories,5310
+1048,Mouse Pad,Accessories,2610
+1049,Travel Pouch,Accessories,2990
+1050,Charging Cable,Accessories,570

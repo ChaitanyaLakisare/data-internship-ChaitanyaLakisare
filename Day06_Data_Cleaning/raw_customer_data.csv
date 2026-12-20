@@ -1,0 +1,211 @@
+CustomerID,Name,Age,City,Purchase_Amount,Signup_Date
+1,Customer_1,,MUMBAI,750.0,2025-01-15
+2,Customer_2,,udupi  ,1800.0,2025-04-10
+3,Customer_3,-5.0,bangalore,250.0,2025-04-10
+4,Customer_4,50.0,Udupi,500.0,nan
+5,Customer_5,35.0,Mumbai,1800.0,2025/02/20
+6,Customer_6,,bangalore,,2025-01-15
+7,Customer_7,200.0,Chennai,1800.0,nan
+8,Customer_8,28.0,udupi  ,1200.0,15-03-2025
+9,Customer_9,,Chennai,500.0,nan
+10,Customer_10,-5.0,nan,1200.0,nan
+11,Customer_11,-5.0,Mumbai,250.0,2025/02/20
+12,Customer_12,50.0,nan,99999.0,15-03-2025
+13,Customer_13,35.0,MUMBAI,1200.0,nan
+14,Customer_14,,Chennai,,2025-01-15
+15,Customer_15,50.0,MUMBAI,1800.0,2025-01-15
+16,Customer_16,50.0,Bangalore,99999.0,2025-04-10
+17,Customer_17,28.0,nan,1800.0,15-03-2025
+18,Customer_18,40.0,udupi  ,1200.0,15-03-2025
+19,Customer_19,35.0,Chennai,1800.0,2025-04-10
+20,Customer_20,25.0,Udupi,250.0,nan
+21,Customer_21,50.0,Mumbai,99999.0,15-03-2025
+22,Customer_22,40.0,bangalore,250.0,2025-01-15
+23,Customer_23,25.0,udupi  ,1200.0,2025-01-15
+24,Customer_24,35.0,udupi  ,250.0,2025/02/20
+25,Customer_25,22.0,MUMBAI,,15-03-2025
+26,Customer_26,200.0,nan,1200.0,nan
+27,Customer_27,40.0,Chennai,1200.0,2025-04-10
+28,Customer_28,19.0,Chennai,1200.0,2025-04-10
+29,Customer_29,22.0,Bangalore,500.0,nan
+30,Customer_30,-5.0,Bangalore,1800.0,2025/02/20
+31,Customer_31,-5.0,Mumbai,500.0,2025-04-10
+32,Customer_32,200.0,MUMBAI,500.0,15-03-2025
+33,Customer_33,28.0,udupi  ,,2025/02/20
+34,Customer_34,,Chennai,99999.0,15-03-2025
+35,Customer_35,,Udupi,1800.0,2025-01-15
+36,Customer_36,19.0,MUMBAI,250.0,2025/02/20
+37,Customer_37,28.0,Mumbai,750.0,2025-04-10
+38,Customer_38,35.0,Mumbai,1200.0,2025/02/20
+39,Customer_39,28.0,MUMBAI,250.0,2025/02/20
+40,Customer_40,,Mumbai,1200.0,2025/02/20
+41,Customer_41,35.0,MUMBAI,,2025/02/20
+42,Customer_42,19.0,bangalore,1200.0,15-03-2025
+43,Customer_43,,MUMBAI,500.0,2025-01-15
+44,Customer_44,25.0,nan,1800.0,nan
+45,Customer_45,,MUMBAI,750.0,2025/02/20
+46,Customer_46,19.0,Mumbai,3000.0,2025-04-10
+47,Customer_47,25.0,Chennai,1200.0,2025/02/20
+48,Customer_48,200.0,nan,250.0,2025-04-10
+49,Customer_49,19.0,Mumbai,500.0,15-03-2025
+50,Customer_50,200.0,Bangalore,3000.0,2025-04-10
+51,Customer_51,35.0,Bangalore,750.0,nan
+52,Customer_52,25.0,Chennai,3000.0,2025-01-15
+53,Customer_53,,Chennai,500.0,2025-04-10
+54,Customer_54,,nan,1800.0,2025-04-10
+55,Customer_55,50.0,bangalore,1800.0,2025-01-15
+56,Customer_56,28.0,Chennai,99999.0,nan
+57,Customer_57,22.0,Bangalore,1800.0,2025/02/20
+58,Customer_58,,MUMBAI,99999.0,2025-04-10
+59,Customer_59,25.0,Mumbai,3000.0,2025-01-15
+60,Customer_60,50.0,Bangalore,,15-03-2025
+61,Customer_61,,Bangalore,250.0,2025-01-15
+62,Customer_62,25.0,bangalore,250.0,15-03-2025
+63,Customer_63,40.0,nan,3000.0,nan
+64,Customer_64,40.0,nan,1200.0,2025/02/20
+65,Customer_65,200.0,udupi  ,1200.0,2025-01-15
+66,Customer_66,,bangalore,1800.0,2025-04-10
+67,Customer_67,40.0,MUMBAI,250.0,nan
+68,Customer_68,25.0,nan,250.0,2025-01-15
+69,Customer_69,200.0,Mumbai,99999.0,2025-04-10
+70,Customer_70,25.0,Chennai,,2025-01-15
+71,Customer_71,200.0,bangalore,500.0,15-03-2025
+72,Customer_72,,Chennai,1200.0,2025-01-15
+73,Customer_73,50.0,Bangalore,250.0,2025-01-15
+74,Customer_74,,Mumbai,99999.0,2025-01-15
+75,Customer_75,19.0,Mumbai,750.0,nan
+76,Customer_76,50.0,Bangalore,99999.0,2025-01-15
+77,Customer_77,35.0,bangalore,1200.0,2025-04-10
+78,Customer_78,25.0,Bangalore,1200.0,15-03-2025
+79,Customer_79,35.0,Chennai,99999.0,15-03-2025
+80,Customer_80,50.0,udupi  ,500.0,2025-01-15
+81,Customer_81,200.0,Mumbai,3000.0,nan
+82,Customer_82,19.0,Udupi,1200.0,nan
+83,Customer_83,19.0,Udupi,99999.0,2025-04-10
+84,Customer_84,22.0,Chennai,250.0,2025-01-15
+85,Customer_85,19.0,MUMBAI,99999.0,15-03-2025
+86,Customer_86,,nan,,nan
+87,Customer_87,19.0,Bangalore,3000.0,2025-01-15
+88,Customer_88,50.0,Bangalore,750.0,nan
+89,Customer_89,22.0,MUMBAI,500.0,nan
+90,Customer_90,50.0,MUMBAI,1800.0,15-03-2025
+91,Customer_91,50.0,Chennai,750.0,2025/02/20
+92,Customer_92,-5.0,Chennai,3000.0,2025-04-10
+93,Customer_93,28.0,MUMBAI,3000.0,2025-04-10
+94,Customer_94,22.0,Mumbai,3000.0,15-03-2025
+95,Customer_95,50.0,Chennai,750.0,nan
+96,Customer_96,28.0,udupi  ,250.0,2025-01-15
+97,Customer_97,28.0,Chennai,3000.0,nan
+98,Customer_98,22.0,Bangalore,99999.0,15-03-2025
+99,Customer_99,-5.0,Chennai,750.0,2025-04-10
+100,Customer_100,35.0,Mumbai,1800.0,nan
+101,Customer_101,200.0,MUMBAI,3000.0,2025-04-10
+102,Customer_102,,Bangalore,99999.0,2025-01-15
+103,Customer_103,200.0,Chennai,250.0,2025-04-10
+104,Customer_104,19.0,Mumbai,,2025-04-10
+105,Customer_105,,udupi  ,250.0,2025/02/20
+106,Customer_106,19.0,Chennai,1800.0,2025/02/20
+107,Customer_107,50.0,Mumbai,3000.0,2025/02/20
+108,Customer_108,25.0,udupi  ,1800.0,2025-04-10
+109,Customer_109,22.0,MUMBAI,750.0,15-03-2025
+110,Customer_110,,Chennai,1200.0,2025-04-10
+111,Customer_111,,udupi  ,3000.0,15-03-2025
+112,Customer_112,50.0,Bangalore,1200.0,15-03-2025
+113,Customer_113,35.0,MUMBAI,99999.0,2025/02/20
+114,Customer_114,28.0,Bangalore,,nan
+115,Customer_115,50.0,Udupi,500.0,2025-01-15
+116,Customer_116,40.0,bangalore,1800.0,2025/02/20
+117,Customer_117,-5.0,Chennai,250.0,2025/02/20
+118,Customer_118,28.0,udupi  ,,nan
+119,Customer_119,22.0,bangalore,3000.0,2025-01-15
+120,Customer_120,28.0,bangalore,1200.0,2025-04-10
+121,Customer_121,35.0,udupi  ,250.0,2025-04-10
+122,Customer_122,28.0,MUMBAI,1200.0,2025/02/20
+123,Customer_123,22.0,Chennai,750.0,2025-01-15
+124,Customer_124,35.0,Udupi,1200.0,2025/02/20
+125,Customer_125,200.0,Bangalore,750.0,15-03-2025
+126,Customer_126,,Mumbai,99999.0,2025/02/20
+127,Customer_127,,Bangalore,250.0,2025/02/20
+128,Customer_128,-5.0,Mumbai,250.0,2025-04-10
+129,Customer_129,19.0,Bangalore,500.0,2025-04-10
+130,Customer_130,200.0,udupi  ,3000.0,2025-04-10
+131,Customer_131,200.0,Udupi,750.0,15-03-2025
+132,Customer_132,28.0,Chennai,500.0,2025-04-10
+133,Customer_133,,Mumbai,1200.0,2025-01-15
+134,Customer_134,22.0,Chennai,1200.0,nan
+135,Customer_135,,Chennai,500.0,2025-01-15
+136,Customer_136,,Chennai,250.0,2025-01-15
+137,Customer_137,35.0,nan,1200.0,2025-04-10
+138,Customer_138,,MUMBAI,1800.0,nan
+139,Customer_139,,Bangalore,99999.0,nan
+140,Customer_140,-5.0,Chennai,99999.0,nan
+141,Customer_141,,Bangalore,1800.0,15-03-2025
+142,Customer_142,,Chennai,500.0,2025-04-10
+143,Customer_143,-5.0,Mumbai,1800.0,nan
+144,Customer_144,28.0,MUMBAI,750.0,15-03-2025
+145,Customer_145,40.0,MUMBAI,750.0,2025/02/20
+146,Customer_146,25.0,udupi  ,500.0,2025/02/20
+147,Customer_147,200.0,nan,1800.0,15-03-2025
+148,Customer_148,19.0,udupi  ,750.0,15-03-2025
+149,Customer_149,35.0,udupi  ,250.0,2025-04-10
+150,Customer_150,40.0,udupi  ,1800.0,2025-04-10
+151,Customer_151,,udupi  ,250.0,2025/02/20
+152,Customer_152,-5.0,udupi  ,750.0,nan
+153,Customer_153,200.0,Udupi,99999.0,2025/02/20
+154,Customer_154,,MUMBAI,750.0,nan
+155,Customer_155,19.0,udupi  ,250.0,nan
+156,Customer_156,,Chennai,,2025-04-10
+157,Customer_157,22.0,MUMBAI,3000.0,2025-01-15
+158,Customer_158,22.0,MUMBAI,1200.0,2025-01-15
+159,Customer_159,19.0,bangalore,1800.0,15-03-2025
+160,Customer_160,-5.0,Udupi,,2025-04-10
+161,Customer_161,19.0,udupi  ,750.0,nan
+162,Customer_162,,Bangalore,99999.0,2025-01-15
+163,Customer_163,19.0,Mumbai,500.0,nan
+164,Customer_164,28.0,nan,750.0,2025-01-15
+165,Customer_165,,Chennai,99999.0,2025-01-15
+166,Customer_166,40.0,Bangalore,3000.0,2025-01-15
+167,Customer_167,50.0,Udupi,750.0,2025-04-10
+168,Customer_168,-5.0,Mumbai,250.0,2025/02/20
+169,Customer_169,19.0,Udupi,500.0,nan
+170,Customer_170,35.0,Chennai,99999.0,2025-04-10
+171,Customer_171,22.0,MUMBAI,99999.0,2025-04-10
+172,Customer_172,28.0,Mumbai,99999.0,2025-04-10
+173,Customer_173,200.0,MUMBAI,3000.0,2025-04-10
+174,Customer_174,50.0,Chennai,750.0,2025-04-10
+175,Customer_175,-5.0,Bangalore,3000.0,15-03-2025
+176,Customer_176,40.0,Chennai,1800.0,nan
+177,Customer_177,50.0,Bangalore,1200.0,2025-04-10
+178,Customer_178,19.0,Mumbai,1200.0,nan
+179,Customer_179,,Mumbai,1800.0,15-03-2025
+180,Customer_180,22.0,udupi  ,750.0,15-03-2025
+181,Customer_181,22.0,Udupi,250.0,nan
+182,Customer_182,200.0,udupi  ,3000.0,2025-01-15
+183,Customer_183,,Udupi,500.0,2025/02/20
+184,Customer_184,,udupi  ,99999.0,2025-01-15
+185,Customer_185,25.0,MUMBAI,99999.0,2025-01-15
+186,Customer_186,28.0,Mumbai,750.0,2025-01-15
+187,Customer_187,22.0,Bangalore,250.0,2025-04-10
+188,Customer_188,35.0,Udupi,1200.0,15-03-2025
+189,Customer_189,22.0,Chennai,1200.0,2025-01-15
+190,Customer_190,50.0,Udupi,99999.0,15-03-2025
+191,Customer_191,22.0,Bangalore,750.0,nan
+192,Customer_192,-5.0,udupi  ,3000.0,2025/02/20
+193,Customer_193,22.0,Udupi,1200.0,nan
+194,Customer_194,25.0,nan,3000.0,nan
+195,Customer_195,25.0,MUMBAI,250.0,2025-04-10
+196,Customer_196,40.0,Mumbai,1200.0,2025/02/20
+197,Customer_197,,Bangalore,1200.0,nan
+198,Customer_198,35.0,Mumbai,,nan
+199,Customer_199,22.0,nan,1200.0,2025/02/20
+200,Customer_200,22.0,Udupi,1800.0,2025/02/20
+1,Customer_1,,MUMBAI,750.0,2025-01-15
+2,Customer_2,,udupi  ,1800.0,2025-04-10
+3,Customer_3,-5.0,bangalore,250.0,2025-04-10
+4,Customer_4,50.0,Udupi,500.0,nan
+5,Customer_5,35.0,Mumbai,1800.0,2025/02/20
+6,Customer_6,,bangalore,,2025-01-15
+7,Customer_7,200.0,Chennai,1800.0,nan
+8,Customer_8,28.0,udupi  ,1200.0,15-03-2025
+9,Customer_9,,Chennai,500.0,nan
+10,Customer_10,-5.0,nan,1200.0,nan
